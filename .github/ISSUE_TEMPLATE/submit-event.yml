@@ -1,0 +1,47 @@
+name: Submit an event
+description: Add an event to the Cottonwood Local calendar. A person reviews it before it publishes.
+title: "Event: "
+labels: ["event"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Event name
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM-DD)
+      description: "Example: 2027-01-23"
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: Start time
+      description: "Example: 6:00 PM"
+  - type: input
+    id: end
+    attributes:
+      label: End time
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: Venue name and street address.
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: A web page with details or tickets.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Community, Government, Library, Recreation, Arts & Music, Food & Drink, Family, Fundraiser]
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One or two sentences.

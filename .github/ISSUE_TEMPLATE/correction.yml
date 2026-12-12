@@ -1,0 +1,17 @@
+name: Report a correction
+description: Wrong hours, an old phone number, a closed business or a wrong event time.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: Which listing or event?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What is wrong, and what is correct?
+    validations:
+      required: true
