@@ -2,7 +2,7 @@
  "name": "Cottonwood Local",
  "city": "Cottonwood, Arizona",
  "tagline": "Everything happening in Cottonwood, delivered each morning.",
- "github_repo": "86326Events/cottonwood-local",
+ "you_repo": "86326Events/cottonwood-local",
  "buttondown_username": "",
  "city_links": [
   {"label": "Pay a utility bill", "url": "https://cottonwoodaz.gov/480/Utility-Billing"},
