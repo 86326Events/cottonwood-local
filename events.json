@@ -1,0 +1,110 @@
+[
+ {
+  "id": "seed-santa-letters",
+  "title": "Letters from Santa mailbox at the Rec Center",
+  "date": "2026-12-12",
+  "end_date": "2026-12-31",
+  "time": "",
+  "location": "Cottonwood Recreation Center, 150 S 6th St",
+  "url": "https://cottonwoodaz.gov/290/Family-Events",
+  "source": "City of Cottonwood",
+  "category": "Recreation",
+  "description": "Kids can mail letters to Santa in the special mailbox inside the Rec Center. Runs November through December."
+ },
+ {
+  "id": "seed-breakfast-santa",
+  "title": "Breakfast with Santa",
+  "date": "2026-12-19",
+  "end_date": null,
+  "time": "",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1987",
+  "source": "City of Cottonwood",
+  "category": "Community",
+  "description": "City holiday event. Open the listing for time and location."
+ },
+ {
+  "id": "seed-pz-dec21",
+  "title": "Planning & Zoning Commission Meeting",
+  "date": "2026-12-21",
+  "end_date": null,
+  "time": "6:00 PM",
+  "location": "City Council Chambers, 1083 E. Riverfront Road",
+  "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1080",
+  "source": "City of Cottonwood",
+  "category": "Government",
+  "description": "Public meeting of the Planning and Zoning Commission."
+ },
+ {
+  "id": "seed-xmas-eve",
+  "title": "Christmas Eve holiday observed, city offices closed",
+  "date": "2026-12-24",
+  "end_date": null,
+  "time": "",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1982",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": ""
+ },
+ {
+  "id": "seed-xmas-day",
+  "title": "Christmas Day holiday observed, city offices closed",
+  "date": "2026-12-25",
+  "end_date": null,
+  "time": "",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1983",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": ""
+ },
+ {
+  "id": "seed-nye-noon",
+  "title": "Noon New Year's Eve Celebration",
+  "date": "2026-12-31",
+  "end_date": null,
+  "time": "12:00 PM",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1988",
+  "source": "City of Cottonwood",
+  "category": "Community",
+  "description": "City-hosted celebration. Open the listing for location details."
+ },
+ {
+  "id": "seed-nye-closed",
+  "title": "New Year's Eve holiday observed, city offices closed",
+  "date": "2026-12-31",
+  "end_date": null,
+  "time": "",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1984",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": ""
+ },
+ {
+  "id": "seed-nyd-closed",
+  "title": "New Year's Day holiday observed, city offices closed",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1985",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": ""
+ },
+ {
+  "id": "seed-mlk-closed",
+  "title": "Martin Luther King Jr. Day holiday observed, city offices closed",
+  "date": "2027-01-18",
+  "end_date": null,
+  "time": "",
+  "location": "",
+  "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1989",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": ""
+ }
+]

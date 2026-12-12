@@ -1,0 +1,30 @@
+{
+ "name": "Cottonwood Local",
+ "city": "Cottonwood, Arizona",
+ "tagline": "Everything happening in Cottonwood, delivered each morning.",
+ "github_repo": "86326Events/cottonwood-local",
+ "buttondown_username": "",
+ "city_links": [
+  {"label": "Pay a utility bill", "url": "https://cottonwoodaz.gov/480/Utility-Billing"},
+  {"label": "Agendas & minutes", "url": "https://cottonwoodaz.gov/Agendas-Minutes"},
+  {"label": "City jobs", "url": "https://cottonwoodaz.gov/jobs"},
+  {"label": "Report a concern", "url": "https://cottonwoodaz.gov/requesttracker.aspx"},
+  {"label": "Alert Center", "url": "https://cottonwoodaz.gov/AlertCenter.aspx"},
+  {"label": "Parks & Recreation", "url": "https://cottonwoodaz.gov/Parks-Recreation"},
+  {"label": "Election information", "url": "https://cottonwoodaz.gov/785/Elections-information"},
+  {"label": "Get city notifications", "url": "https://cottonwoodaz.gov/136/Notifications"},
+  {"label": "The Cottonwood Snapshot (city newsletter)", "url": "https://mailchi.mp/cottonwoodaz/cottonwoodsnapshot"}
+ ],
+ "categories": [
+  {"id": "restaurants", "label": "Eat & drink"},
+  {"id": "parks", "label": "Parks"},
+  {"id": "entertainment", "label": "Entertainment"},
+  {"id": "shopping", "label": "Shopping"},
+  {"id": "services", "label": "Services"},
+  {"id": "health", "label": "Health"},
+  {"id": "schools", "label": "Schools"},
+  {"id": "churches", "label": "Churches"},
+  {"id": "gyms", "label": "Fitness & rec"},
+  {"id": "lodging", "label": "Lodging"}
+ ]
+}

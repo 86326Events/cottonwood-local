@@ -1,0 +1,73 @@
+name: Update data and deploy
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # refresh news, events, weather every 3 hours
+    - cron: "0 13 * * *"     # 6:00 AM Arizona time: also build and send the daily newsletter
+  issues:
+    types: [labeled]          # publish an approved submission right away
+  workflow_dispatch:
+    inputs:
+      digest:
+        description: "Also build and send today's newsletter"
+        type: boolean
+        default: false
+      places:
+        description: "Force a places refresh from OpenStreetMap"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["site/**", "config/**", "scripts/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'issues' || github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Refresh data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          AUTO_SEND: ${{ vars.AUTO_SEND }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event.schedule }}" = "0 13 * * *" ] || [ "${{ inputs.digest }}" = "true" ]; then ARGS="$ARGS --digest"; fi
+          if [ "${{ inputs.places }}" = "true" ]; then ARGS="$ARGS --places"; fi
+          python scripts/update.py $ARGS
+      - name: Commit refreshed data
+        run: |
+          git config user.name "cottonwood-local-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || (git commit -m "Refresh data [skip ci]" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

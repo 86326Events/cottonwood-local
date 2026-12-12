@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-12-12",
+  "subject": "Cottonwood Local · Saturday, Dec 12",
+  "weather": "",
+  "alerts": [
+   {
+    "title": "Flood Recovery Information Available",
+    "url": "https://cottonwoodaz.gov/AlertCenter.aspx?AID=Flood-Recovery-Information-Available-12",
+    "source": "City of Cottonwood",
+    "severity": "city"
+   }
+  ],
+  "news": [
+   {
+    "title": "Planning & Zoning Commission Meeting",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1080",
+    "source": "City of Cottonwood",
+    "summary": "The Planning and Zoning Commission meets Monday, December 21, 2026, at 6:00 p.m. in the City Council Chambers at 1083 E. Riverfront Road."
+   },
+   {
+    "title": "City of Cottonwood 2026 Holiday Events",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1079",
+    "source": "City of Cottonwood",
+    "summary": "The city lists holiday events happening around Cottonwood in the coming weeks and encourages everyone to take part."
+   },
+   {
+    "title": "Airport Commission Meeting",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1078",
+    "source": "City of Cottonwood",
+    "summary": "Tenants and the public are invited to a meeting where the commission will discuss changes to Cottonwood Municipal Airport rates and fees."
+   },
+   {
+    "title": "Old Town Master Plan Info",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1039",
+    "source": "City of Cottonwood",
+    "summary": "Residents can take the Old Town Master Plan community questionnaire. More information is on the city's Old Town Master Plan page."
+   }
+  ],
+  "events": [
+   {
+    "title": "Letters from Santa mailbox at the Rec Center",
+    "date": "2026-12-12",
+    "time": "",
+    "location": "Cottonwood Recreation Center, 150 S 6th St",
+    "url": "https://cottonwoodaz.gov/290/Family-Events"
+   },
+   {
+    "title": "Breakfast with Santa",
+    "date": "2026-12-19",
+    "time": "",
+    "location": "",
+    "url": "https://cottonwoodaz.gov/Calendar.aspx?EID=1987"
+   }
+  ],
+  "markdown": "Good morning, Cottonwood. Here is what is happening for Saturday, December 12.\n\n**Alert:** [Flood Recovery Information Available](https://cottonwoodaz.gov/AlertCenter.aspx?AID=Flood-Recovery-Information-Available-12)\n\n## In the news\n- [Planning & Zoning Commission Meeting](https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1080) (City of Cottonwood)\n- [City of Cottonwood 2026 Holiday Events](https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1079) (City of Cottonwood)\n- [Airport Commission Meeting](https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1078) (City of Cottonwood)\n- [Old Town Master Plan Info](https://cottonwoodaz.gov/CivicAlerts.aspx?AID=1039) (City of Cottonwood)\n\n## This week\n- **Sat Dec 12** [Letters from Santa mailbox at the Rec Center](https://cottonwoodaz.gov/290/Family-Events) · Cottonwood Recreation Center, 150 S 6th St\n- **Sat Dec 19** [Breakfast with Santa](https://cottonwoodaz.gov/Calendar.aspx?EID=1987)\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ }
+]
