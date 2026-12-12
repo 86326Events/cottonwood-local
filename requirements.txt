@@ -1,0 +1,5 @@
+feedparser>=6.0
+icalendar>=6.0
+recurring-ical-events>=3.0
+requests>=2.31
+python-dateutil>=2.9
