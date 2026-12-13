@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "id": "manual-first-day-hike-2027",
+  "title": "First Day Hike at Dead Horse Ranch State Park",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "10:00 AM",
+  "location": "Dead Horse Ranch State Park, 675 Dead Horse Ranch Rd",
+  "url": "https://azstateparks.com/dead-horse",
+  "source": "AZ State Parks",
+  "category": "Recreation",
+  "description": "Guided New Year's Day hike on the lagoon and Arroyo trails."
+ }
+]

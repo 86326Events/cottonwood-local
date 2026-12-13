@@ -627,6 +627,8 @@ def refresh_places(status: dict, submitted: list[dict], force: bool) -> None:
         except Exception as ex:  # noqa: BLE001
             record(status, "places:OpenStreetMap", False, error=str(ex))
     curated = [p for p in read_json("curated-places", [])]
+    own = {p["name"].lower() for p in curated + submitted}
+    osm = [p for p in osm if p["name"].lower() not in own]
     by_key = {}
     for p in curated + submitted + osm:  # curated and submitted win over OSM duplicates
         by_key.setdefault((p["name"].lower(), p["category"]), p)

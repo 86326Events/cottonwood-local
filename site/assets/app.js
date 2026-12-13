@@ -50,7 +50,7 @@
     if (p.hours) rows.push(esc(p.hours));
     var map = '';
     if (p.lat != null && p.lon != null) map = 'https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lon + '#map=18/' + p.lat + '/' + p.lon;
-    else if (p.address) map = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent(p.address + ', Cottonwood, AZ');
+    else map = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent((p.address && p.address.indexOf('AZ') > -1 ? p.address : (p.address || p.name) + ', Cottonwood, AZ'));
     if (map) rows.push('<a href="' + esc(map) + '" target="_blank" rel="noopener">View on map ↗</a>');
     return '<article class="card place"><h3>' + (p.website ? '<a href="' + esc(safe(p.website)) + '" target="_blank" rel="noopener">' + esc(p.name) + '</a>' : esc(p.name)) + '</h3>' +
       (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
@@ -99,8 +99,10 @@
     var newcomer = '<section class="block"><div class="wrap two"><div>' + head('New in town', 'Welcome to Cottonwood', 'Quick links to the city services people ask about most. These go to the official City of Cottonwood site.') + '<ul class="links">' + links + '</ul></div>' +
       '<div>' + head('Questions', 'Quick answers') + faq() + '</div></div></section>';
 
+    var feat = D.places.filter(function (p) { return p.featured; });
+    var visit = feat.length ? '<section class="block"><div class="wrap">' + head('Visit', 'Places to visit', 'Parks, trails, museums and a scenic railroad, all within a short drive of Cottonwood.', '<a class="more" href="#directory">All places</a>') + '<div class="grid">' + feat.map(placeCard).join('') + '</div></div></section>' : '';
     var cta = '<section class="block"><div class="wrap"><div class="cta"><h2>Never miss what is happening</h2><p>One short email each morning with the headlines, the weather and the week ahead.</p>' + subForm('sub-foot') + '</div></div></section>';
-    return hero + events + news + explore + newcomer + cta;
+    return hero + events + news + visit + explore + newcomer + cta;
   }
 
   function faq() {
