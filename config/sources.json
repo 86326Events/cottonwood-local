@@ -22,22 +22,6 @@
       "max_items": 25,
       "category": "local",
       "link": "https://www.verdenews.com/news/local/"
-    },
-    {
-      "name": "Red Rock News",
-      "type": "rss",
-      "url": "https://www.redrocknews.com/category/news/news-stories/feed/",
-      "category": "local",
-      "link": "https://www.redrocknews.com/",
-      "must_match": [
-        "Cottonwood",
-        "Clarkdale",
-        "Verde Village",
-        "Verde Valley",
-        "Mingus",
-        "Camp Verde",
-        "Yavapai"
-      ]
     }
   ],
   "alerts": [
