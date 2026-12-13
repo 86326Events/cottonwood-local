@@ -15,13 +15,13 @@
     },
     {
       "name": "Verde Independent",
-      "type": "rss",
-      "url": "https://www.verdenews.com/search/?f=rss&t=article&q=Cottonwood&l=25&s=start_time&sd=desc",
+      "type": "html",
+      "url": "https://www.verdenews.com/news/local/",
+      "link_pattern": "/news/local/",
+      "min_title_chars": 25,
+      "max_items": 25,
       "category": "local",
-      "link": "https://www.verdenews.com/news/local/",
-      "must_match": [
-        "Cottonwood"
-      ]
+      "link": "https://www.verdenews.com/news/local/"
     },
     {
       "name": "Red Rock News",

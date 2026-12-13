@@ -55,6 +55,21 @@ OSM = {"elements": [
     {"type": "node", "id": 5, "lat": 0, "lon": 0, "tags": {"name": "Mystery", "man_made": "tower"}},
 ]}
 
+
+HTML = b"""<html><head><script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[
+{"@type":"ListItem","url":"https://www.verdenews.com/news/local/ld-story/article_9.html","name":"Council approves new Riverfront trail funding"}]}</script>
+<style>.x{color:red}</style></head><body>
+<nav><a href="/news/">News</a><a href="/news/local/">Local</a><a href="/news/local/page/2/">Older stories from this section</a></nav>
+<article><a href="/news/local/cottonwood-council-votes-on-old-town-plan/article_abc.html"><h2>Cottonwood council votes on Old Town plan</h2></a>
+<time datetime="2026-12-11T14:30:00-07:00">Dec 11</time></article>
+<article><a href="/news/local/clarkdale-school-board-meets-tuesday/article_def.html" title="x">Clarkdale school board meets Tuesday to discuss budget</a></article>
+<a href="/news/local/cottonwood-council-votes-on-old-town-plan/article_abc.html">Read more about this story here today</a>
+<a href="https://other.example.com/news/local/outside-story-with-a-long-title-here/article_z.html">Outside site story with a long headline</a>
+<a href="/sports/football-team-wins/article_s.html">Football team wins big in playoff opener</a>
+<a href="/news/local/short/article_q.html">Short</a>
+<script>var a = "<a href='/news/local/fake-in-script-should-be-ignored-entirely/article_f.html'>fake fake fake fake fake fake</a>";</script>
+</body></html>"""
+
 FORM = "### Event name\n\nHoliday Lights Walk\n\n### Date (YYYY-MM-DD)\n\n2026-12-20\n\n### Start time\n\n6:00 PM\n\n### End time\n\n_No response_\n\n### Link\n\njavascript:alert(1)\n"
 
 
@@ -96,5 +111,18 @@ se = u.submission_to_event(f, "https://github.com/o/r/issues/1")
 check("submission: valid event, unsafe link replaced", se and se["date"] == "2026-12-20" and se["url"].startswith("https://github.com"))
 check("submission: bad date rejected", u.submission_to_event({"event name": "X", "date (yyyy-mm-dd)": "soon"}, "u") is None)
 check("time_to_24 sorts", u.time_to_24("6:00 PM") == "18:00" and u.time_to_24("12:00 AM") == "00:00" and u.time_to_24("") == "99:99")
+
+hs = {"name": "VI", "url": "https://www.verdenews.com/news/local/", "link_pattern": "/news/local/", "min_title_chars": 25}
+h = u.parse_html_news(HTML, hs)
+ht = [i["title"] for i in h]
+check("html: finds the 3 real stories", len(h) == 3)
+check("html: keeps JSON-LD story first", ht[0] == "Council approves new Riverfront trail funding")
+check("html: skips menu, pagination, short, off-site and off-section links", not any(x in " ".join(ht) for x in ("Older stories", "Outside site", "Football", "Short")))
+check("html: ignores links inside script tags", not any("fake" in x for x in ht))
+check("html: dedupes repeated article link", sum("Old Town" in x for x in ht) == 1)
+check("html: reads <time datetime> into Arizona time", [i for i in h if "Old Town" in i["title"]][0]["published"].startswith("2026-12-11T14:30"))
+check("html: relative links made absolute", all(i["url"].startswith("https://www.verdenews.com/") for i in h))
+check("html: must_match filters", [i["title"] for i in u.parse_html_news(HTML, {**hs, "must_match": ["clarkdale"]})] == ["Clarkdale school board meets Tuesday to discuss budget"])
+check("html: empty page gives no items", u.parse_html_news(b"<html><body>nothing</body></html>", hs) == [])
 
 sys.exit(1 if check.failed else 0)

@@ -154,6 +154,129 @@ def parse_news(raw: bytes | str, src: dict) -> list[dict]:
     return out
 
 
+class _LinkCollector:
+    """Collects <a href> links with their visible text, plus any <time datetime> and JSON-LD seen
+    on the page. Uses only the standard library so the workflow needs no extra packages."""
+
+    def __init__(self):
+        from html.parser import HTMLParser
+
+        outer = self
+        self.links, self.jsonld = [], []
+        self._a = None
+        self._ld = None
+        self._skip = 0
+
+        class P(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                a = dict(attrs)
+                if tag in ("script", "style", "noscript"):
+                    if tag == "script" and "ld+json" in (a.get("type") or ""):
+                        outer._ld = []
+                    else:
+                        outer._skip += 1
+                elif tag == "a" and a.get("href"):
+                    outer._a = {"href": a["href"], "text": [], "title": a.get("title") or a.get("aria-label") or "", "date": ""}
+                elif tag == "time" and outer._a is not None:
+                    outer._a["date"] = a.get("datetime", "")
+                elif tag == "time" and a.get("datetime") and outer.links and not outer.links[-1]["date"]:
+                    outer.links[-1]["date"] = a["datetime"]  # date shown right after the headline link
+                elif tag == "img" and outer._a is not None and a.get("alt"):
+                    outer._a["title"] = outer._a["title"] or a["alt"]
+
+            def handle_endtag(self, tag):
+                if tag == "script" and outer._ld is not None:
+                    outer.jsonld.append("".join(outer._ld))
+                    outer._ld = None
+                elif tag in ("script", "style", "noscript"):
+                    outer._skip = max(0, outer._skip - 1)
+                elif tag == "a" and outer._a is not None:
+                    outer._a["text"] = re.sub(r"\s+", " ", " ".join(outer._a["text"])).strip()
+                    outer.links.append(outer._a)
+                    outer._a = None
+
+            def handle_data(self, data):
+                if outer._ld is not None:
+                    outer._ld.append(data)
+                elif outer._a is not None and not outer._skip:
+                    outer._a["text"].append(data)
+
+        self.parser = P(convert_charrefs=True)
+
+
+def parse_html_news(raw: bytes | str, src: dict) -> list[dict]:
+    """Read headlines straight from a news section page (for sites with no RSS feed).
+
+    src keys: url (page), link_pattern (regex an article URL must match), min_title_chars (default 25),
+    must_match (optional words the headline must contain).
+    Order on the page is kept. Publication dates are read when the page exposes them, otherwise left
+    empty and filled with the first-seen date by refresh_news().
+    """
+    from urllib.parse import urljoin, urlparse
+
+    text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
+    pat = re.compile(src.get("link_pattern", r"."))
+    min_chars = int(src.get("min_title_chars", 25))
+    must = [m.lower() for m in src.get("must_match", [])]
+    base = src["url"]
+    host = urlparse(base).netloc.replace("www.", "")
+
+    c = _LinkCollector()
+    c.parser.feed(text)
+    c.parser.close()
+
+    cands = []  # (title, url, date)
+    for blob in c.jsonld:  # structured data first: it carries real dates
+        try:
+            data = json.loads(blob)
+        except Exception:  # noqa: BLE001
+            continue
+        stack = data if isinstance(data, list) else [data]
+        while stack:
+            d = stack.pop(0)
+            if not isinstance(d, dict):
+                continue
+            for k in ("itemListElement", "@graph", "mainEntity"):
+                v = d.get(k)
+                if isinstance(v, list):
+                    stack += v
+                elif isinstance(v, dict):
+                    stack.append(v)
+            item = d.get("item") if isinstance(d.get("item"), dict) else d
+            if item.get("@type") in ("NewsArticle", "Article", "BlogPosting", "ListItem") and (item.get("headline") or item.get("name")) and (item.get("url") or d.get("url")):
+                cands.append((item.get("headline") or item.get("name"), item.get("url") or d.get("url"), item.get("datePublished") or ""))
+    for a in c.links:
+        title = a["text"] if len(a["text"]) >= min_chars else a["title"]
+        cands.append((title, a["href"], a["date"]))
+
+    out, seen = [], set()
+    for title, href, date in cands:
+        title = clean(title or "", 200)
+        url = http_url(urljoin(base, (href or "").strip()))
+        if not url or len(title) < min_chars or url in seen:
+            continue
+        if urlparse(url).netloc.replace("www.", "") != host or not pat.search(url):
+            continue
+        if url.rstrip("/") == base.rstrip("/") or re.search(r"/(page|category|tag|author)/", url):
+            continue
+        if must and not any(m in title.lower() for m in must):
+            continue
+        seen.add(url)
+        pub = None
+        if date:
+            try:
+                from dateutil import parser as dparse
+
+                d = dparse.parse(date)
+                d = d if d.tzinfo else d.replace(tzinfo=TZ)
+                pub = d.astimezone(TZ).isoformat(timespec="minutes")
+            except Exception:  # noqa: BLE001
+                pub = None
+        out.append({"id": sid(url), "title": title, "url": url, "source": src["name"], "category": src.get("category", "local"), "published": pub, "summary": ""})
+    return out[: int(src.get("max_items", 25))]
+
+
+
 def _date_of(s: str):
     from dateutil import parser as dparse
 
@@ -351,9 +474,14 @@ def refresh_news(status: dict) -> None:
     fresh, failed = [], set()
     for src in CFG["news"]:
         try:
-            items = parse_news(http_get(src["url"]), src)
+            raw = http_get(src["url"])
+            items = parse_html_news(raw, src) if src.get("type") == "html" else parse_news(raw, src)
             if not items:
-                raise ValueError("feed parsed but returned no usable items")
+                raise ValueError("page parsed but returned no usable items" if src.get("type") == "html" else "feed parsed but returned no usable items")
+            if src.get("type") == "html":  # pages often show no dates: use the day we first saw each story
+                first_seen = {i["url"]: i.get("published") for i in old}
+                for i in items:
+                    i["published"] = i["published"] or first_seen.get(i["url"]) or now().isoformat(timespec="minutes")
             fresh += items
             record(status, f"news:{src['name']}", True, len(items))
         except Exception as ex:  # noqa: BLE001 - one bad source must not stop the run
