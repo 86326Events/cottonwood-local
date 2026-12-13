@@ -172,6 +172,8 @@ details.faq p { margin-top: .6rem; color: var(--muted); max-width: 44rem; }
 /* directory */
 .search { width: 100%; max-width: 26rem; padding: .7rem 1rem; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; margin-bottom: 1rem; }
 .place h3 { overflow-wrap: anywhere; }
+.place h3 a { text-decoration: underline; text-decoration-color: var(--line); text-decoration-thickness: 2px; }
+.place h3 a:hover { text-decoration-color: var(--river); }
 .place .row { font-size: .9rem; color: var(--muted); overflow-wrap: anywhere; }
 .badge { font: 500 .68rem/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); border: 1px solid var(--line); padding: .25rem .4rem; border-radius: 4px; }
 

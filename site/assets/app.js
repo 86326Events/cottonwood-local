@@ -52,7 +52,7 @@
     if (p.lat != null && p.lon != null) map = 'https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lon + '#map=18/' + p.lat + '/' + p.lon;
     else map = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent((p.address && p.address.indexOf('AZ') > -1 ? p.address : (p.address || p.name) + ', Cottonwood, AZ'));
     if (map) rows.push('<a href="' + esc(map) + '" target="_blank" rel="noopener">View on map ↗</a>');
-    return '<article class="card place"><h3>' + (p.website ? '<a href="' + esc(safe(p.website)) + '" target="_blank" rel="noopener">' + esc(p.name) + '</a>' : esc(p.name)) + '</h3>' +
+    return '<article class="card place"><h3>' + '<a href="' + esc(p.website ? safe(p.website) : map) + '" target="_blank" rel="noopener">' + esc(p.name) + '</a></h3>' +
       (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
       rows.map(function (r) { return '<div class="row">' + r + '</div>'; }).join('') +
       '<div class="src"><span class="pill">' + esc(cat ? cat.label : p.category) + '</span><span class="badge">' + esc(p.source) + '</span></div></article>';
