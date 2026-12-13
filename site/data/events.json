@@ -36,18 +36,6 @@
   "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1983"
  },
  {
-  "id": "9dfccd85a1",
-  "title": "New Year's Eve Holiday Observed - Offices Closed",
-  "date": "2026-12-31",
-  "end_date": null,
-  "time": "",
-  "location": "- Cottonwood AZ 86326",
-  "url": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47",
-  "source": "City of Cottonwood",
-  "category": "Closures",
-  "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1984"
- },
- {
   "id": "24e8e31236",
   "title": "Noon New Year’s Eve Celebration",
   "date": "2026-12-31",
@@ -60,16 +48,16 @@
   "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1988"
  },
  {
-  "id": "86eef542f5",
-  "title": "New Year's Day Holiday Observed - Offices Closed",
-  "date": "2027-01-01",
+  "id": "9dfccd85a1",
+  "title": "New Year's Eve Holiday Observed - Offices Closed",
+  "date": "2026-12-31",
   "end_date": null,
   "time": "",
   "location": "- Cottonwood AZ 86326",
   "url": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47",
   "source": "City of Cottonwood",
   "category": "Closures",
-  "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1985"
+  "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1984"
  },
  {
   "id": "manual-first-day-hike-2027",
@@ -82,6 +70,18 @@
   "source": "AZ State Parks",
   "category": "Recreation",
   "description": "Guided New Year's Day hike on the lagoon and Arroyo trails."
+ },
+ {
+  "id": "86eef542f5",
+  "title": "New Year's Day Holiday Observed - Offices Closed",
+  "date": "2027-01-01",
+  "end_date": null,
+  "time": "",
+  "location": "- Cottonwood AZ 86326",
+  "url": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1985"
  },
  {
   "id": "31eed5bb00",
