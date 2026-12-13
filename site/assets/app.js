@@ -48,6 +48,10 @@
     if (p.address) rows.push(esc(p.address));
     if (p.phone) rows.push(esc(p.phone));
     if (p.hours) rows.push(esc(p.hours));
+    var map = '';
+    if (p.lat != null && p.lon != null) map = 'https://www.openstreetmap.org/?mlat=' + p.lat + '&mlon=' + p.lon + '#map=18/' + p.lat + '/' + p.lon;
+    else if (p.address) map = 'https://www.openstreetmap.org/search?query=' + encodeURIComponent(p.address + ', Cottonwood, AZ');
+    if (map) rows.push('<a href="' + esc(map) + '" target="_blank" rel="noopener">View on map ↗</a>');
     return '<article class="card place"><h3>' + (p.website ? '<a href="' + esc(safe(p.website)) + '" target="_blank" rel="noopener">' + esc(p.name) + '</a>' : esc(p.name)) + '</h3>' +
       (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
       rows.map(function (r) { return '<div class="row">' + r + '</div>'; }).join('') +
