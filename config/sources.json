@@ -1,7 +1,10 @@
 {
   "timezone": "America/Phoenix",
-  "location": { "lat": 34.7392, "lon": -112.0099, "label": "Cottonwood, AZ" },
-
+  "location": {
+    "lat": 34.7392,
+    "lon": -112.0099,
+    "label": "Cottonwood, AZ"
+  },
   "news": [
     {
       "name": "City of Cottonwood",
@@ -11,11 +14,14 @@
       "link": "https://cottonwoodaz.gov/CivicAlerts.aspx"
     },
     {
-      "name": "Journal AZ",
+      "name": "Verde Independent",
       "type": "rss",
-      "url": "https://journalaz.com/category/verde-valley-news/cottonwood-news/feed/",
+      "url": "https://www.verdenews.com/search/?f=rss&t=article&q=Cottonwood&l=25&s=start_time&sd=desc",
       "category": "local",
-      "link": "https://journalaz.com/category/verde-valley-news/cottonwood-news/"
+      "link": "https://www.verdenews.com/news/local/",
+      "must_match": [
+        "Cottonwood"
+      ]
     },
     {
       "name": "Red Rock News",
@@ -23,10 +29,17 @@
       "url": "https://www.redrocknews.com/category/news/news-stories/feed/",
       "category": "local",
       "link": "https://www.redrocknews.com/",
-      "must_match": ["Cottonwood", "Clarkdale", "Verde Village", "Verde Valley", "Mingus", "Camp Verde", "Yavapai"]
+      "must_match": [
+        "Cottonwood",
+        "Clarkdale",
+        "Verde Village",
+        "Verde Valley",
+        "Mingus",
+        "Camp Verde",
+        "Yavapai"
+      ]
     }
   ],
-
   "alerts": [
     {
       "name": "City of Cottonwood",
@@ -35,7 +48,6 @@
       "link": "https://cottonwoodaz.gov/AlertCenter.aspx"
     }
   ],
-
   "events": [
     {
       "name": "City of Cottonwood",
@@ -56,23 +68,97 @@
       "link": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47"
     }
   ],
-
   "places": {
     "enabled": true,
     "overpass_url": "https://overpass-api.de/api/interpreter",
     "refresh_days": 7,
-    "bbox": [34.69, -112.06, 34.78, -111.93],
+    "bbox": [
+      34.69,
+      -112.06,
+      34.78,
+      -111.93
+    ],
     "categories": {
-      "restaurants": [["amenity", "restaurant|cafe|fast_food|ice_cream|bar|pub|biergarten"], ["craft", "winery|brewery|distillery"], ["shop", "wine|bakery|deli|coffee"]],
-      "parks": [["leisure", "park|playground|dog_park|nature_reserve|garden|picnic_table"]],
-      "schools": [["amenity", "school|college|kindergarten|university"]],
-      "churches": [["amenity", "place_of_worship"]],
-      "gyms": [["leisure", "fitness_centre|sports_centre|swimming_pool|golf_course"]],
-      "entertainment": [["tourism", "museum|gallery|attraction|viewpoint"], ["amenity", "theatre|cinema|arts_centre|nightclub"]],
-      "lodging": [["tourism", "hotel|motel|guest_house|hostel|camp_site|apartment"]],
-      "health": [["amenity", "clinic|doctors|dentist|hospital|pharmacy|veterinary"]],
-      "shopping": [["shop", "supermarket|convenience|clothes|gift|books|hardware|doityourself|florist|jewelry|antiques|art|mall|department_store"]],
-      "services": [["amenity", "bank|post_office|library|townhall|police|fire_station|courthouse"], ["office", "government|estate_agent|insurance|lawyer|accountant"], ["shop", "car_repair|hairdresser|beauty|laundry"]]
+      "restaurants": [
+        [
+          "amenity",
+          "restaurant|cafe|fast_food|ice_cream|bar|pub|biergarten"
+        ],
+        [
+          "craft",
+          "winery|brewery|distillery"
+        ],
+        [
+          "shop",
+          "wine|bakery|deli|coffee"
+        ]
+      ],
+      "parks": [
+        [
+          "leisure",
+          "park|playground|dog_park|nature_reserve|garden|picnic_table"
+        ]
+      ],
+      "schools": [
+        [
+          "amenity",
+          "school|college|kindergarten|university"
+        ]
+      ],
+      "churches": [
+        [
+          "amenity",
+          "place_of_worship"
+        ]
+      ],
+      "gyms": [
+        [
+          "leisure",
+          "fitness_centre|sports_centre|swimming_pool|golf_course"
+        ]
+      ],
+      "entertainment": [
+        [
+          "tourism",
+          "museum|gallery|attraction|viewpoint"
+        ],
+        [
+          "amenity",
+          "theatre|cinema|arts_centre|nightclub"
+        ]
+      ],
+      "lodging": [
+        [
+          "tourism",
+          "hotel|motel|guest_house|hostel|camp_site|apartment"
+        ]
+      ],
+      "health": [
+        [
+          "amenity",
+          "clinic|doctors|dentist|hospital|pharmacy|veterinary"
+        ]
+      ],
+      "shopping": [
+        [
+          "shop",
+          "supermarket|convenience|clothes|gift|books|hardware|doityourself|florist|jewelry|antiques|art|mall|department_store"
+        ]
+      ],
+      "services": [
+        [
+          "amenity",
+          "bank|post_office|library|townhall|police|fire_station|courthouse"
+        ],
+        [
+          "office",
+          "government|estate_agent|insurance|lawyer|accountant"
+        ],
+        [
+          "shop",
+          "car_repair|hairdresser|beauty|laundry"
+        ]
+      ]
     }
   }
 }
