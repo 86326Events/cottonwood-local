@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T22:02-07:00",
+ "updated": "2026-12-14T01:46-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 29,
    "unit": "F",
-   "short": "Mostly Clear",
-   "wind": "NW 3 to 7 mph",
+   "short": "Clear",
+   "wind": "NW 7 mph",
    "isDaytime": false
   },
   {
