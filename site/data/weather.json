@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T21:56-07:00",
+ "updated": "2026-12-15T01:15-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 31,
    "unit": "F",
    "short": "Clear",
@@ -62,7 +62,7 @@
    "temp": 63,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 0 to 6 mph",
+   "wind": "N 1 to 6 mph",
    "isDaytime": true
   }
  ]
