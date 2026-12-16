@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-16",
+  "subject": "Cottonwood Local · Wednesday, Dec 16",
+  "weather": "Today: 62°F, Sunny.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Office Closures and Departmental Updates for the Christmas Holiday",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1081",
+    "source": "City of Cottonwood",
+    "summary": ""
+   },
+   {
+    "title": "Read More Need2Know: Dec. 16-22",
+    "url": "https://www.verdenews.com/news/local/need2know-dec-16-22/article_0959b6fb-73af-4a9b-971b-cde611f594df.html",
+    "source": "Verde Independent",
+    "summary": ""
+   },
+   {
+    "title": "City of Cottonwood 2026 Holiday Events",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1079",
+    "source": "City of Cottonwood",
+    "summary": "The holiday season is approaching and there is much for the community to look forward to in the coming weeks. Events are scheduled to take place around Cottonwood and we encourage everyone to take part in the…"
+   },
+   {
+    "title": "Airport Commission Meeting",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1078",
+    "source": "City of Cottonwood",
+    "summary": "The public and airport tenants are encouraged to attend this meeting in which the commission will discuss changes to the Cottonwood Municipal Airport’s rates and fees."
+   }
+  ],
+  "events": [
+   {
+    "title": "Breakfast with Santa",
+    "date": "2026-12-19",
+    "time": "8:00 AM – 10:00 AM",
+    "location": "Cottonwood Recreation Center - 150 S 6th St Cottonwood AZ 86326",
+    "url": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47"
+   }
+  ],
+  "markdown": "Good morning, Cottonwood. Here is what is happening for Wednesday, December 16.\n\n**Weather.** Today: 62°F, Sunny.\n\n## In the news\n- [Office Closures and Departmental Updates for the Christmas Holiday](https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1081) (City of Cottonwood)\n- [Read More Need2Know: Dec. 16-22](https://www.verdenews.com/news/local/need2know-dec-16-22/article_0959b6fb-73af-4a9b-971b-cde611f594df.html) (Verde Independent)\n- [City of Cottonwood 2026 Holiday Events](https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1079) (City of Cottonwood)\n- [Airport Commission Meeting](https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1078) (City of Cottonwood)\n\n## This week\n- **Sat Dec 19** [Breakfast with Santa](https://cottonwoodaz.gov/calendar.aspx?CID=14,47) · 8:00 AM – 10:00 AM · Cottonwood Recreation Center - 150 S 6th St Cottonwood AZ 86326\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-15",
   "subject": "Cottonwood Local · Tuesday, Dec 15",
   "weather": "Today: 60°F, Sunny.",
