@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-16T14:52-07:00",
+ "updated": "2026-12-16T18:16-07:00",
  "periods": [
-  {
-   "name": "This Afternoon",
-   "temp": 62,
-   "unit": "F",
-   "short": "Sunny",
-   "wind": "NE 6 mph",
-   "isDaytime": true
-  },
   {
    "name": "Tonight",
    "temp": 31,
@@ -64,6 +56,14 @@
    "short": "Clear",
    "wind": "N 1 to 5 mph",
    "isDaytime": false
+  },
+  {
+   "name": "Sunday",
+   "temp": 67,
+   "unit": "F",
+   "short": "Sunny",
+   "wind": "E 0 to 3 mph",
+   "isDaytime": true
   }
  ]
 }
