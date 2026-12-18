@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-17T14:51-07:00",
+ "updated": "2026-12-17T18:16-07:00",
  "periods": [
-  {
-   "name": "This Afternoon",
-   "temp": 62,
-   "unit": "F",
-   "short": "Sunny",
-   "wind": "S 1 to 5 mph",
-   "isDaytime": true
-  },
   {
    "name": "Tonight",
    "temp": 29,
@@ -64,6 +56,14 @@
    "short": "Mostly Clear",
    "wind": "S 5 mph",
    "isDaytime": false
+  },
+  {
+   "name": "Monday",
+   "temp": 60,
+   "unit": "F",
+   "short": "Showers And Thunderstorms Likely",
+   "wind": "S 3 to 22 mph",
+   "isDaytime": true
   }
  ]
 }
