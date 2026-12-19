@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-19T08:45-07:00",
+ "updated": "2026-12-19T11:53-07:00",
  "periods": [
   {
    "name": "Today",
-   "temp": 67,
+   "temp": 68,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 0 to 6 mph",
+   "wind": "E 1 mph",
    "isDaytime": true
   },
   {
    "name": "Tonight",
-   "temp": 36,
+   "temp": 38,
    "unit": "F",
    "short": "Clear",
-   "wind": "N 6 mph",
+   "wind": "N 3 mph",
    "isDaytime": false
   },
   {
    "name": "Sunday",
-   "temp": 69,
+   "temp": 68,
    "unit": "F",
    "short": "Sunny",
-   "wind": "E 2 to 8 mph",
+   "wind": "E 0 to 5 mph",
    "isDaytime": true
   },
   {
    "name": "Sunday Night",
    "temp": 37,
    "unit": "F",
-   "short": "Mostly Clear",
-   "wind": "SE 7 mph",
+   "short": "Clear",
+   "wind": "S 5 mph",
    "isDaytime": false
   },
   {
    "name": "Monday",
-   "temp": 56,
+   "temp": 62,
    "unit": "F",
-   "short": "Showers And Thunderstorms Likely",
-   "wind": "S 7 to 20 mph",
+   "short": "Sunny then Rain Showers Likely",
+   "wind": "S 3 to 22 mph",
    "isDaytime": true
   },
   {
    "name": "Monday Night",
-   "temp": 25,
+   "temp": 27,
    "unit": "F",
-   "short": "Slight Chance Rain And Snow Showers",
-   "wind": "W 9 to 16 mph",
+   "short": "Rain Showers Likely then Slight Chance Rain And Snow Showers",
+   "wind": "W 8 to 16 mph",
    "isDaytime": false
   },
   {
    "name": "Tuesday",
-   "temp": 44,
+   "temp": 47,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NW 10 to 23 mph",
+   "wind": "NW 6 to 18 mph",
    "isDaytime": true
   },
   {
@@ -62,7 +62,7 @@
    "temp": 21,
    "unit": "F",
    "short": "Mostly Clear",
-   "wind": "NW 10 to 17 mph",
+   "wind": "NW 10 to 18 mph",
    "isDaytime": false
   }
  ]
