@@ -106,5 +106,17 @@
   "source": "City of Cottonwood",
   "category": "Closures",
   "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1991"
+ },
+ {
+  "id": "7d8a851092",
+  "title": "Juneteenth Holiday Observed - Offices Closed",
+  "date": "2027-06-18",
+  "end_date": null,
+  "time": "",
+  "location": "- Cottonwood AZ 86326",
+  "url": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47",
+  "source": "City of Cottonwood",
+  "category": "Closures",
+  "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1992"
  }
 ]
