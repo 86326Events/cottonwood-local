@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21T06:50-07:00",
+ "updated": "2026-12-21T08:59-07:00",
  "periods": [
   {
    "name": "Today",
    "temp": 62,
    "unit": "F",
    "short": "Sunny then Rain Showers Likely",
-   "wind": "S 5 to 21 mph",
+   "wind": "S 7 to 21 mph",
    "isDaytime": true
   },
   {
