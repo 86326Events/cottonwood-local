@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20T18:43-07:00",
+ "updated": "2026-12-20T21:08-07:00",
  "periods": [
   {
    "name": "Tonight",
    "temp": 37,
    "unit": "F",
    "short": "Clear",
-   "wind": "SE 5 mph",
+   "wind": "S 5 mph",
    "isDaytime": false
   },
   {
