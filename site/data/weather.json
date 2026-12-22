@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T12:09-07:00",
+ "updated": "2026-12-22T14:51-07:00",
  "periods": [
   {
    "name": "This Afternoon",
    "temp": 48,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NW 15 to 18 mph",
+   "wind": "NW 18 mph",
    "isDaytime": true
   },
   {
