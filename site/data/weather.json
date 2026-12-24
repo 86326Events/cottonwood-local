@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T18:21-07:00",
+ "updated": "2026-12-23T21:03-07:00",
  "periods": [
   {
    "name": "Tonight",
    "temp": 18,
    "unit": "F",
    "short": "Clear",
-   "wind": "NW 5 to 13 mph",
+   "wind": "NW 5 to 9 mph",
    "isDaytime": false
   },
   {
