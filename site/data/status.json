@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T18:21-07:00",
+ "updated": "2026-12-24T21:05-07:00",
  "sources": {
   "news:City of Cottonwood": {
    "ok": true,
    "count": 5,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "news:Journal AZ": {
    "ok": false,
@@ -23,43 +23,43 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "alerts:NWS": {
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "weather:NWS": {
    "ok": true,
    "count": 8,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "submissions:GitHub": {
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "events:City of Cottonwood:ics:x?catID=14&feed=calendar": {
    "ok": true,
    "count": 9,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "events:City of Cottonwood:ics:x?catID=47&feed=calendar": {
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "events:City of Cottonwood:civicplus_rss:=58&CID=All-calendar.xml": {
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-24T18:21-07:00"
+   "at": "2026-12-24T21:05-07:00"
   },
   "places:OpenStreetMap": {
    "ok": true,
@@ -76,8 +76,8 @@
   "news:Verde Independent": {
    "ok": false,
    "count": 0,
-   "error": "page parsed but returned no usable items",
-   "at": "2026-12-24T18:21-07:00"
+   "error": "429 Client Error: Too Many Requests for url: https://www.verdenews.com/news/local/",
+   "at": "2026-12-24T21:05-07:00"
   }
  }
 }
