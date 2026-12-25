@@ -615,7 +615,14 @@ def refresh_events(status: dict, submitted: list[dict]) -> None:
 def refresh_places(status: dict, submitted: list[dict], force: bool) -> None:
     cfg = CFG["places"]
     path = DATA / "places.json"
-    stale = (not path.exists()) or (now().timestamp() - path.stat().st_mtime > cfg["refresh_days"] * 86400)
+    # Use the time of the last successful refresh, not the file's modified time: a GitHub
+    # checkout stamps every file "now", so a modified-time test would never come due.
+    last = status["sources"].get("places:OpenStreetMap", {})
+    try:
+        due = now() - dt.datetime.fromisoformat(last["at"]) > dt.timedelta(days=cfg["refresh_days"])
+    except (KeyError, ValueError):
+        due = True
+    stale = (not path.exists()) or due or not last.get("ok")
     existing = read_json("places", [])
     osm = [p for p in existing if p.get("source") == "OpenStreetMap"]
     if cfg["enabled"] and (force or stale):
