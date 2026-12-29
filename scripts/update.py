@@ -364,6 +364,50 @@ def parse_ics(raw: bytes, src: dict, start: dt.date, end: dt.date) -> list[dict]
     return out
 
 
+def parse_tribe(payload: dict, src: dict) -> list[dict]:
+    """Events from a WordPress site running The Events Calendar (its public JSON feed)."""
+    out, cities = [], [c.lower() for c in src.get("cities", [])]
+    for e in payload.get("events", []):
+        title, start, end = clean(e.get("title", ""), 160), e.get("start_date") or "", e.get("end_date") or ""
+        if not title or not re.match(r"\d{4}-\d\d-\d\d", start):
+            continue
+        v = e.get("venue") if isinstance(e.get("venue"), dict) else {}
+        if cities and clean(v.get("city") or "").lower() not in cities:
+            continue
+        date, last = start[:10], end[:10]
+        time = ""
+        if not e.get("all_day"):
+            a, b = dt.datetime.fromisoformat(start), dt.datetime.fromisoformat(end or start)
+            time = fmt_time(a) + (f" – {fmt_time(b)}" if b.date() == a.date() and b > a else "")
+        place = ", ".join(x for x in [clean(v.get("venue") or ""), clean(v.get("address") or ""), clean(v.get("city") or "") if cities else ""] if x)
+        out.append({"id": sid(title, date), "title": title, "date": date, "end_date": last if last > date else None, "time": time,
+                    "location": place or src.get("place", ""), "url": http_url(e.get("url") or "") or src.get("link", ""),
+                    "source": src["name"], "category": src.get("category") or classify_event(title), "description": ""})
+    return out
+
+
+def fetch_tribe(src: dict, start: dt.date, end: dt.date) -> list[dict]:
+    items = []
+    for page in range(1, 6):
+        d = get_json(f"{src['url']}?per_page=50&page={page}&start_date={start}&end_date={end}")
+        items += parse_tribe(d, src)
+        if page >= int(d.get("total_pages") or 1):
+            break
+    return items
+
+
+_COMMON = set("the a an and of at in on for with to from new years year day annual event prescott cottonwood valley quartzsite az arizona".split())
+
+
+def same_event(a: dict, b: dict) -> bool:
+    """Two sites listing one event under slightly different names on the same day."""
+    if a["date"] != b["date"] or a.get("source") == b.get("source"):
+        return False
+    x, y = ({w for w in re.findall(r"[a-z0-9]+", e["title"].lower().replace("’", "").replace("'", "")) if w not in _COMMON} for e in (a, b))
+    k = len(x & y)
+    return k >= 2 and k / min(len(x), len(y)) >= 0.75
+
+
 def place_category(tags: dict, rules: dict) -> str | None:
     for cat, pairs in rules.items():
         for key, pattern in pairs:
@@ -586,7 +630,9 @@ def refresh_events(status: dict, submitted: list[dict]) -> None:
         key = f"events:{src['name']}:{src['type']}:{src['url'][-24:]}"
         try:
             if src["type"] == "ics":
-                items = parse_ics(http_get(src["url"], accept="text/calendar"), src, start, end)
+                items = parse_ics(http_get(src["url"], accept="text/calendar"), src, start, min(end, start + dt.timedelta(days=src.get("days", 180))))
+            elif src["type"] == "tribe":
+                items = fetch_tribe(src, start, end)
             else:
                 items = parse_civicplus_events(http_get(src["url"]), src)
             fresh += items
@@ -598,14 +644,14 @@ def refresh_events(status: dict, submitted: list[dict]) -> None:
     ok_names = {s["name"] for s in CFG["events"]} - failed
     carried = [e for e in old if e.get("source") in failed and e.get("source") not in ok_names]
     manual = read_json("manual-events", [])
-    combined = carried + fresh + manual + submitted
+    combined = manual + submitted + carried + fresh
     seen, out = set(), []
     for e in sorted(combined, key=lambda e: (e["date"], time_to_24(e.get("time", "")), e["title"].lower())):
         last = e.get("end_date") or e["date"]
         if last < start.isoformat():
             continue
         k = (e["title"].lower(), e["date"])
-        if k in seen:
+        if k in seen or any(same_event(e, o) for o in out if o["date"] == e["date"]):
             continue
         seen.add(k)
         out.append(e)
