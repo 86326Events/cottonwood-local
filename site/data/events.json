@@ -49,7 +49,7 @@
  },
  {
   "id": "manual-manzanita-outreach-food-sharing-2027-01-02",
-  "title": "Manzanita Outreach Food Sharing",
+  "title": "Manzanita Outreach Food Sharing Event",
   "date": "2027-01-02",
   "end_date": null,
   "time": "8:00 AM – 10:00 AM",
@@ -58,18 +58,6 @@
   "source": "Verde Valley Events",
   "category": "Community",
   "description": "Free."
- },
- {
-  "id": "58c7dd0870",
-  "title": "Manzanita Outreach Food Sharing Event",
-  "date": "2027-01-02",
-  "end_date": null,
-  "time": "8:00 AM – 10:00 AM",
-  "location": "CCV, 406 S. 6th Street, Cottonwood",
-  "url": "https://www.verdevalleyevents.com/event/manzanita-outreach-food-sharing-event/",
-  "source": "Verde Valley Events",
-  "category": "Community",
-  "description": ""
  },
  {
   "id": "manual-jerome-first-saturday-art-wine-walk-2027-01-02",
