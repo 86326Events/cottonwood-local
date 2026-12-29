@@ -24,16 +24,16 @@
   "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1984"
  },
  {
-  "id": "manual-first-day-hike-2027",
-  "title": "First Day Hike at Dead Horse Ranch State Park",
+  "id": "manual-first-day-hike-2027-01-01",
+  "title": "First Day Hike",
   "date": "2027-01-01",
   "end_date": null,
   "time": "10:00 AM",
-  "location": "Dead Horse Ranch State Park, 675 Dead Horse Ranch Rd",
-  "url": "https://azstateparks.com/dead-horse",
-  "source": "AZ State Parks",
+  "location": "Dead Horse Ranch State Park",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/first-day-hike",
+  "source": "Tiny Towns USA",
   "category": "Recreation",
-  "description": "Guided New Year's Day hike on the lagoon and Arroyo trails."
+  "description": ""
  },
  {
   "id": "86eef542f5",
@@ -60,6 +60,42 @@
   "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1989"
  },
  {
+  "id": "manual-walt-richardson-in-concert-2027-01-23",
+  "title": "Walt Richardson in concert",
+  "date": "2027-01-23",
+  "end_date": null,
+  "time": "7:00 PM",
+  "location": "Old Town Center for the Arts, 633 N 5th St",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/walt-richardson-in-concert",
+  "source": "Tiny Towns USA",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "manual-muriel-anderson-in-concert-2027-02-06",
+  "title": "Muriel Anderson in concert",
+  "date": "2027-02-06",
+  "end_date": null,
+  "time": "7:00 PM",
+  "location": "Old Town Center for the Arts, 633 N 5th St",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/muriel-anderson-in-concert",
+  "source": "Tiny Towns USA",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "manual-johnny-cash-tribute-band-2027-02-13",
+  "title": "Johnny Cash Tribute Band",
+  "date": "2027-02-13",
+  "end_date": null,
+  "time": "7:00 PM",
+  "location": "Old Town Center for the Arts, 633 N 5th St",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/johnny-cash-tribute-band",
+  "source": "Tiny Towns USA",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
   "id": "001ccd4538",
   "title": "Presidents Day Holiday Observed - Offices Closed",
   "date": "2027-02-15",
@@ -70,6 +106,66 @@
   "source": "City of Cottonwood",
   "category": "Closures",
   "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1990"
+ },
+ {
+  "id": "manual-arizona-wine-country-artists-village-2027-03-12",
+  "title": "Arizona Wine Country Artists Village",
+  "date": "2027-03-12",
+  "end_date": "2027-03-14",
+  "time": "",
+  "location": "Old Town Activity Park",
+  "url": "https://artists-village.com/",
+  "source": "Artists Village",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "manual-will-hoge-and-jon-tyler-wiley-2027-03-27",
+  "title": "Will Hoge and Jon Tyler Wiley",
+  "date": "2027-03-27",
+  "end_date": null,
+  "time": "7:00 PM",
+  "location": "Old Town Center for the Arts, 633 N 5th St",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/will-hoge-and-jon-tyler-wiley",
+  "source": "Tiny Towns USA",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "manual-verde-valley-birding-nature-festival-2027-04-22",
+  "title": "Verde Valley Birding & Nature Festival",
+  "date": "2027-04-22",
+  "end_date": "2027-04-24",
+  "time": "",
+  "location": "Tours across the Verde Valley",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/verde-valley-birding-and-nature-festival",
+  "source": "Tiny Towns USA",
+  "category": "Recreation",
+  "description": ""
+ },
+ {
+  "id": "manual-arizona-wine-country-artists-village-2027-04-23",
+  "title": "Arizona Wine Country Artists Village",
+  "date": "2027-04-23",
+  "end_date": "2027-04-25",
+  "time": "",
+  "location": "Old Town Activity Park",
+  "url": "https://artists-village.com/",
+  "source": "Artists Village",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "manual-family-nature-day-2027-04-24",
+  "title": "Family Nature Day",
+  "date": "2027-04-24",
+  "end_date": null,
+  "time": "10:00 AM – 3:00 PM",
+  "location": "Dead Horse Ranch State Park",
+  "url": "https://www.tinytownsusa.com/az/cottonwood/events/family-nature-day",
+  "source": "Tiny Towns USA",
+  "category": "Family",
+  "description": ""
  },
  {
   "id": "1c5e0f0ff3",
