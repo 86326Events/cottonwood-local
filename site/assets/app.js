@@ -24,6 +24,7 @@
     return '<form class="sub" data-sub novalidate>' +
       '<label class="visually" for="' + id + '" style="position:absolute;left:-999px">Email address</label>' +
       '<input id="' + id + '" type="email" required autocomplete="email" placeholder="you@example.com">' +
+      '<input class="hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-999px">' +
       '<button class="btn" type="submit">Subscribe free</button>' +
       '<p class="msg" role="status"></p></form>';
   }
@@ -79,9 +80,9 @@
     var today = '<aside class="today" aria-label="Today in Cottonwood"><div><span class="eyebrow">Today</span><div class="date">' + esc(fmt(t, { weekday: 'long', month: 'long', day: 'numeric' })) + '</div></div>' +
       (wx.length ? '<div class="wx">' + wx.map(function (p) { return '<div><b>' + esc(p.temp) + '°</b><span>' + esc(p.name) + ': ' + esc(p.short) + '</span></div>'; }).join('') + '</div>' : '') +
       '<div class="counts"><div><b>' + up.length + '</b><span>upcoming events</span></div><div><b>' + D.places.length + '</b><span>places listed</span></div><div><b>' + allSources + '</b><span>sources watched</span></div></div></aside>';
-    var hero = '<section class="hero"><div class="wrap"><div><span class="eyebrow">Free daily newsletter</span><h1>Cottonwood, every morning.</h1>' +
-      '<p class="lede">Local news, this week\'s events and a guide to the town, in one email before breakfast. Gathered automatically from the city, local papers and your neighbors.</p>' +
-      subForm('sub-hero') + '<ul class="trust"><li>Free</li><li>Sent at 6 AM</li><li>Unsubscribe anytime</li></ul></div>' + today + '</div></section>';
+    var hero = '<section class="hero"><div class="wrap"><div><span class="eyebrow">Free weekly newsletter</span><h1>Cottonwood, every morning.</h1>' +
+      '<p class="lede">Local news, this week\'s events and a guide to the town, in one email a week. Gathered automatically from the city, local papers and your neighbors.</p>' +
+      subForm('sub-hero') + '<ul class="trust"><li>Free</li><li>Every Wednesday</li><li>Unsubscribe anytime</li></ul></div>' + today + '</div></section>';
 
     var events = '<section class="block"><div class="wrap">' + head('Calendar', "What's on this week", 'City meetings, holiday events and community listings.', '<a class="more" href="#events">All events</a>') +
       (list.length ? '<ul class="evlist">' + list.map(evRow).join('') + '</ul>' : '<p class="muted">No events listed yet. Add one on the <a href="#submit">submit page</a>.</p>') + '</div></section>';
@@ -101,7 +102,7 @@
 
     var feat = D.places.filter(function (p) { return p.featured; });
     var visit = feat.length ? '<section class="block"><div class="wrap">' + head('Visit', 'Places to visit', 'Parks, trails, museums and a scenic railroad, all within a short drive of Cottonwood.', '<a class="more" href="#directory">All places</a>') + '<div class="grid">' + feat.map(placeCard).join('') + '</div></div></section>' : '';
-    var cta = '<section class="block"><div class="wrap"><div class="cta"><h2>Never miss what is happening</h2><p>One short email each morning with the headlines, the weather and the week ahead.</p>' + subForm('sub-foot') + '</div></div></section>';
+    var cta = '<section class="block"><div class="wrap"><div class="cta"><h2>Never miss what is happening</h2><p>One short email a week with the headlines, the weather and what’s coming up.</p>' + subForm('sub-foot') + '</div></div></section>';
     return hero + events + news + visit + explore + newcomer + cta;
   }
 
@@ -110,7 +111,7 @@
       ['What is Cottonwood Local?', 'A free guide to Cottonwood, Arizona that collects news, events and local listings in one place. It is independent and is not run by the city.'],
       ['Where does the information come from?', 'Official City of Cottonwood feeds, local newspapers (headline, short excerpt and link only), the National Weather Service, OpenStreetMap and submissions from neighbors. It refreshes automatically every few hours.'],
       ['How do I add an event or a business?', 'Use the Submit page. Submissions are checked by a person before they appear, usually within a day.'],
-      ['Does the site track me?', 'The site sets no tracking cookies and has no accounts. The newsletter is delivered by a separate email service that only receives the address you give it.'],
+      ['Does the site track me?', 'The site sets no tracking cookies and has no accounts. If you sign up for the newsletter, your email address goes on a private list that is used only to send it, and every issue has an unsubscribe link.'],
       ['A listing is wrong. How do I fix it?', 'Many directory entries come from OpenStreetMap. Send a correction on the Submit page and we will fix it at the source.']
     ];
     return q.map(function (x) { return '<details class="faq"><summary>' + esc(x[0]) + '</summary><p>' + esc(x[1]) + '</p></details>'; }).join('');
@@ -164,8 +165,8 @@
 
   function issueView(date) {
     var i = D.issues.filter(function (x) { return x.date === date; })[0];
-    if (!i) return '<section class="block"><div class="wrap"><p>That issue was not found. <a href="#newsletter">Back to the archive</a></p></div></section>';
-    return '<section class="block"><div class="wrap"><a href="#newsletter" class="small">← All issues</a><div class="head" style="margin-top:1rem"><div><span class="eyebrow">' + esc(fmt(i.date, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })) + '</span><h2>' + esc(i.subject) + '</h2></div></div><div class="issue-body">' +
+    if (!i) return '<section class="block"><div class="wrap"><p>That briefing was not found. <a href="#newsletter">Back to all briefings</a></p></div></section>';
+    return '<section class="block"><div class="wrap"><a href="#newsletter" class="small">← All briefings</a><div class="head" style="margin-top:1rem"><div><span class="eyebrow">' + esc(fmt(i.date, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' })) + '</span><h2>' + esc(i.subject) + '</h2></div></div><div class="issue-body">' +
       (i.weather ? '<p><strong>Weather.</strong> ' + esc(i.weather) + '</p>' : '') +
       (i.alerts && i.alerts.length ? '<p>' + i.alerts.map(function (a) { return '<strong>Alert:</strong> <a href="' + esc(safe(a.url)) + '" target="_blank" rel="noopener">' + esc(a.title) + '</a>'; }).join('<br>') + '</p>' : '') +
       '<div><h3>In the news</h3><ul>' + i.news.map(function (n) { return '<li><a href="' + esc(safe(n.url)) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a> <span class="muted">(' + esc(n.source) + ')</span></li>'; }).join('') + '</ul></div>' +
@@ -173,8 +174,8 @@
   }
   function newsletter() {
     var past = D.issues.map(function (i) { return '<li><a href="#issue-' + esc(i.date) + '"><span>' + esc(i.subject) + '</span></a></li>'; }).join('');
-    return '<section class="block"><div class="wrap two"><div>' + head('Newsletter', 'The morning email', 'Headlines, weather and the week ahead. Built and sent automatically at 6 AM Arizona time.') + subForm('sub-nl') + '</div>' +
-      '<div>' + head('Archive', 'Past issues') + (past ? '<ul class="links">' + past + '</ul>' : '<p class="muted">The first issue appears after the next automatic run.</p>') + '</div></div></section>';
+    return '<section class="block"><div class="wrap two"><div>' + head('Newsletter', 'The weekly email', 'What’s coming up, the weather and local headlines, every Wednesday. We’ll send a link to confirm your address first.') + subForm('sub-nl') + '</div>' +
+      '<div>' + head('On the site', 'Daily briefings') + (past ? '<ul class="links">' + past + '</ul>' : '<p class="muted">The first issue appears after the next automatic run.</p>') + '</div></div></section>';
   }
 
   function ghLink(t) { var r = D.site.github_repo; return r ? 'https://github.com/' + r + '/issues/new?template=' + t : ''; }
@@ -195,7 +196,7 @@
     var s = D.status && D.status.sources ? D.status.sources : {};
     var rows = Object.keys(s).map(function (k) { var v = s[k]; return '<tr><td>' + esc(k) + '</td><td>' + (v.ok ? 'OK' : 'Failed') + '</td><td>' + esc(v.count) + '</td></tr>'; }).join('');
     return '<section class="block"><div class="wrap"><div class="issue-body">' + head('About', 'How Cottonwood Local works') +
-      '<p>A scheduled job runs every few hours. It reads the City of Cottonwood news and calendar feeds, local newspaper feeds, the National Weather Service forecast and alerts, and OpenStreetMap places. Approved neighbor submissions are added to the same data, and a morning newsletter is assembled from the result.</p>' +
+      '<p>A scheduled job runs every few hours. It reads the City of Cottonwood news and calendar feeds, local newspaper feeds, the National Weather Service forecast and alerts, and OpenStreetMap places. Approved neighbor submissions are added to the same data, and a morning briefing is assembled from the result.</p>' +
       '<p>Only headlines, short excerpts and links are stored. Full stories stay with their publishers. Event times and details can change, so confirm with the organizer before you go.</p>' +
       '<p class="note">Cottonwood Local is independent. It is not operated or endorsed by the City of Cottonwood.</p>' +
       (rows ? '<div><h3>Source status</h3><div class="table-wrap"><table class="status"><thead><tr><th>Source</th><th>State</th><th>Items</th></tr></thead><tbody>' + rows + '</tbody></table></div></div>' : '') +
@@ -240,14 +241,15 @@
   document.addEventListener('submit', function (e) {
     var f = e.target.closest('form[data-sub]'); if (!f) return;
     e.preventDefault();
-    var input = f.querySelector('input[type=email]'), msg = f.querySelector('.msg'), u = D.site.buttondown_username;
-    if (!input.value || input.value.indexOf('@') < 1) { msg.textContent = 'Enter a valid email address.'; return; }
-    if (!u) { msg.textContent = 'Signups open once the site owner adds a Buttondown username (README, step 3).'; return; }
-    var g = document.createElement('form'); g.method = 'post'; g.target = '_blank';
-    g.action = 'https://buttondown.com/api/emails/embed-subscribe/' + encodeURIComponent(u);
-    var i = document.createElement('input'); i.type = 'hidden'; i.name = 'email'; i.value = input.value.trim();
-    g.appendChild(i); document.body.appendChild(g); g.submit(); g.remove();
-    msg.textContent = 'Almost done. Check your inbox to confirm.';
+    var input = f.querySelector('input[type=email]'), msg = f.querySelector('.msg'), btn = f.querySelector('button'), u = D.site.newsletter_url;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) { msg.textContent = 'Enter a valid email address.'; return; }
+    if (!u) { msg.textContent = 'Signups open soon. Please check back in a few days.'; return; }
+    btn.disabled = true; msg.textContent = 'One moment…';
+    fetch(u, { method: 'POST', body: JSON.stringify({ email: input.value.trim(), town: 'cottonwood', website: f.querySelector('.hp').value }) })
+      .then(function (r) { return r.json(); })
+      .then(function (r) { if (!r.success) throw 0; input.value = ''; msg.textContent = 'Almost done. Check your inbox (and spam) for a link to confirm.'; })
+      .catch(function () { msg.textContent = 'That didn’t go through. Please try again in a minute.'; })
+      .then(function () { btn.disabled = false; });
   });
   window.addEventListener('hashchange', route);
 
