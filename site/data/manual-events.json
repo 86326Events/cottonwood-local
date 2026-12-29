@@ -24,6 +24,42 @@
   "description": ""
  },
  {
+  "id": "manual-manzanita-outreach-food-sharing-2027-01-02",
+  "title": "Manzanita Outreach Food Sharing",
+  "date": "2027-01-02",
+  "end_date": null,
+  "time": "8:00 AM – 10:00 AM",
+  "location": "CCV, 406 S 6th St",
+  "url": "https://www.verdevalleyevents.com/event/manzanita-outreach-food-sharing-event/",
+  "source": "Verde Valley Events",
+  "category": "Community",
+  "description": "Free."
+ },
+ {
+  "id": "manual-jerome-first-saturday-art-wine-walk-2027-01-02",
+  "title": "Jerome First Saturday Art & Wine Walk",
+  "date": "2027-01-02",
+  "end_date": null,
+  "time": "5:00 PM – 8:00 PM",
+  "location": "Downtown Jerome",
+  "url": "https://www.verdevalleyevents.com/event/jerome-art-walk/",
+  "source": "Verde Valley Events",
+  "category": "Arts & Music",
+  "description": "Free."
+ },
+ {
+  "id": "manual-abba-cadabra-gold-tour-2027-01-15",
+  "title": "ABBA Cadabra Gold Tour",
+  "date": "2027-01-15",
+  "end_date": null,
+  "time": "7:00 PM – 9:30 PM",
+  "location": "Sedona Performing Arts Center, 995 Upper Red Rock Loop Rd",
+  "url": "https://www.verdevalleyevents.com/event/abbafab-at-sedona-performing-arts-center/",
+  "source": "Verde Valley Events",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
   "id": "manual-walt-richardson-in-concert-2027-01-23",
   "title": "Walt Richardson in concert",
   "date": "2027-01-23",
@@ -48,6 +84,30 @@
   "description": ""
  },
  {
+  "id": "manual-jerome-first-saturday-art-wine-walk-2027-02-06",
+  "title": "Jerome First Saturday Art & Wine Walk",
+  "date": "2027-02-06",
+  "end_date": null,
+  "time": "5:00 PM – 8:00 PM",
+  "location": "Downtown Jerome",
+  "url": "https://www.verdevalleyevents.com/event/jerome-art-walk/",
+  "source": "Verde Valley Events",
+  "category": "Arts & Music",
+  "description": "Free."
+ },
+ {
+  "id": "manual-sedona-marathon-2027-02-06",
+  "title": "Sedona Marathon",
+  "date": "2027-02-06",
+  "end_date": null,
+  "time": "6:00 AM – 3:00 PM",
+  "location": "Sedona",
+  "url": "https://www.verdevalleyevents.com/event/runsedona/",
+  "source": "Verde Valley Events",
+  "category": "Recreation",
+  "description": ""
+ },
+ {
   "id": "manual-johnny-cash-tribute-band-2027-02-13",
   "title": "Johnny Cash Tribute Band",
   "date": "2027-02-13",
@@ -58,6 +118,42 @@
   "source": "Tiny Towns USA",
   "category": "Arts & Music",
   "description": ""
+ },
+ {
+  "id": "manual-touch-a-truck-in-camp-verde-2027-02-13",
+  "title": "Touch a Truck in Camp Verde",
+  "date": "2027-02-13",
+  "end_date": null,
+  "time": "11:00 AM – 3:00 PM",
+  "location": "Camp Verde Sports Complex, 990 Champion Trail",
+  "url": "https://www.verdevalleyevents.com/event/touch-a-truck-camp-verde/",
+  "source": "Verde Valley Events",
+  "category": "Family",
+  "description": "Free."
+ },
+ {
+  "id": "manual-sedona-international-film-festival-2027-02-20",
+  "title": "Sedona International Film Festival",
+  "date": "2027-02-20",
+  "end_date": "2027-02-28",
+  "time": "",
+  "location": "Mary D. Fisher Theater, 2030 W SR 89A, Sedona",
+  "url": "https://www.verdevalleyevents.com/event/sedona-international-film-festival/",
+  "source": "Verde Valley Events",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "manual-jerome-first-saturday-art-wine-walk-2027-03-06",
+  "title": "Jerome First Saturday Art & Wine Walk",
+  "date": "2027-03-06",
+  "end_date": null,
+  "time": "5:00 PM – 8:00 PM",
+  "location": "Downtown Jerome",
+  "url": "https://www.verdevalleyevents.com/event/jerome-art-walk/",
+  "source": "Verde Valley Events",
+  "category": "Arts & Music",
+  "description": "Free."
  },
  {
   "id": "manual-arizona-wine-country-artists-village-2027-03-12",
@@ -72,6 +168,18 @@
   "description": ""
  },
  {
+  "id": "manual-camp-verde-pecan-wine-festival-2027-03-20",
+  "title": "Camp Verde Pecan & Wine Festival",
+  "date": "2027-03-20",
+  "end_date": "2027-03-21",
+  "time": "",
+  "location": "Camp Verde Community Field, 75 E Holloman St",
+  "url": "https://www.verdevalleyevents.com/event/camp-verde-pecan-wine-festival/",
+  "source": "Verde Valley Events",
+  "category": "Community",
+  "description": "Free admission."
+ },
+ {
   "id": "manual-will-hoge-and-jon-tyler-wiley-2027-03-27",
   "title": "Will Hoge and Jon Tyler Wiley",
   "date": "2027-03-27",
@@ -82,6 +190,18 @@
   "source": "Tiny Towns USA",
   "category": "Arts & Music",
   "description": ""
+ },
+ {
+  "id": "manual-cottonwood-community-band-spring-concert-2027-04-18",
+  "title": "Cottonwood Community Band Spring Concert",
+  "date": "2027-04-18",
+  "end_date": null,
+  "time": "3:00 PM – 5:00 PM",
+  "location": "Phillip England Center, 210 Camp Lincoln Rd, Camp Verde",
+  "url": "https://www.verdevalleyevents.com/event/cottonwood-community-band-spring-concert-2/",
+  "source": "Verde Valley Events",
+  "category": "Arts & Music",
+  "description": "Free."
  },
  {
   "id": "manual-verde-valley-birding-nature-festival-2027-04-22",
@@ -118,5 +238,17 @@
   "source": "Tiny Towns USA",
   "category": "Family",
   "description": ""
+ },
+ {
+  "id": "manual-corn-fest-in-camp-verde-2027-07-17",
+  "title": "Corn Fest in Camp Verde",
+  "date": "2027-07-17",
+  "end_date": null,
+  "time": "9:00 AM – 4:00 PM",
+  "location": "Camp Verde Community Center gym and Main Street",
+  "url": "https://www.verdevalleyevents.com/event/corn-fest/",
+  "source": "Verde Valley Events",
+  "category": "Community",
+  "description": "Free."
  }
 ]
