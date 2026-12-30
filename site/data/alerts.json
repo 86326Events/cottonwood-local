@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "title": "Flood Watch issued December 30 at 10:02AM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.7392&lon=-112.0099",
+  "source": "National Weather Service",
+  "severity": "severe"
+ }
+]
