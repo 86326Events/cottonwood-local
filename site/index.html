@@ -2,44 +2,105 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cottonwood Local</title>
-<meta name="claude:search" content="Local news, events calendar, weekly newsletter and business directory for Cottonwood, Arizona and the Verde Valley. Browse headlines from the city and local papers, see what is on this week, find places by category, and subscribe to a morning email. Similar to a small-town community portal.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="News, events, a weekly newsletter and a local guide for Cottonwood, Arizona.">
+<meta name="claude:search" content="Bright community website for Cottonwood, Arizona and the Verde Valley. Browse upcoming events by town and type, read local headlines, check the weather, find places on a searchable directory, see yearly festivals, city services and help numbers, play a trivia quiz, sign up for a weekly newsletter and submit an event. Illustrated Old Town street, river and red rocks; similar to a small-town portal or events calendar. Colors and decorations change with the season and upcoming holidays.">
+<meta name="description" content="News, events, places, a weekly newsletter and real help for Cottonwood, Arizona and the Verde Valley.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
-<a class="skip" href="#app">Skip to content</a>
-<header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="#home" aria-label="Cottonwood Local, home">
-      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 2c5 4 9 8.5 9 14.2 0 4-2.4 7-6.2 8.1V30h-5.6v-5.7C9.400 23.200 7 20.200 7 16.200 7 10.500 11 6 16 2z" fill="currentColor"/><path d="M16 9v15" stroke="var(--hero-bg)" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-      <span>Cottonwood <b>Local</b></span>
-    </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#news" data-nav="news">News</a>
-      <a href="#events" data-nav="events">Events</a>
-      <a href="#directory" data-nav="directory">Directory</a>
-      <a href="#newsletter" data-nav="newsletter">Newsletter</a>
-      <a href="#submit" data-nav="submit">Submit</a>
-      <a href="#about" data-nav="about">About</a>
-    </nav>
-  </div>
-</header>
+<a class="skip" href="#events">Skip to events</a>
+<div class="helpbar">Emergency: call <a href="tel:911">911</a>. Police, not urgent: <a href="tel:9286491397">928-649-1397</a>. City Hall: <a href="tel:9286345526">928-634-5526</a>.</div>
 <div id="alerts"></div>
-<main id="app" tabindex="-1"><div class="wrap"><p class="muted pad">Loading Cottonwood…</p></div></main>
-<footer class="foot">
-  <div class="wrap">
-    <p><strong>Cottonwood Local</strong> is an independent community project. It is not run, endorsed or reviewed by the City of Cottonwood. Headlines and short excerpts link to the original publishers.</p>
-    <p class="muted" id="updated"></p>
-<p class="copy">&copy; <span class="cy">2026</span> Cottonwood Local. All rights reserved. Linked headlines belong to their publishers.</p><script>(function(){var y=new Date().getFullYear();if(y>2026)document.querySelector('.cy').textContent='2026\u2013'+y})()</script>
-</div>
-</footer>
-<script src="assets/app.js"></script>
-<script src="season-theme.js" data-site="cotton" defer></script>
+<header><div class="in">
+  <a class="logo" href="#home"><svg width="30" height="32" viewBox="0 0 32 34" aria-hidden="true"><path d="M16 1C24 7 30 12 30 19c0 5-5 8-12 7v7h-4v-7C7 27 2 24 2 19 2 12 8 7 16 1z" fill="#ffc62e"/><path d="M16 9v18M16 17l6-4M16 21l-6-4" stroke="#0a4742" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Cottonwood Local</a>
+  <nav aria-label="Main"><a href="#events">Events</a><a href="#news">News</a><a href="#newsletter">Newsletter</a><a href="#city">City services</a><a href="#directory">Places</a><a href="#activities">Activities</a><a href="#business">Businesses</a><a href="#help">Get help</a><a href="#trivia">Trivia</a><a href="#submit">Submit</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="in">
+  <h1>Good things grow in Cottonwood</h1>
+  <p>Events, local news, places to go and real help for Old Town, the Verde Valley and everyone who calls it home.</p>
+  <div class="b"><a class="btn" href="#events">See what's coming up</a><a class="btn y" href="#newsletter">Get the free newsletter</a></div></div>
+<svg viewBox="0 0 1440 540" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Old Town storefronts between golden cottonwood trees, with a train, vineyards, red rocks and a kayak on the Verde River">
+<defs><linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7f7fd1"/><stop offset="1" stop-color="#4c5aa6"/></linearGradient><linearGradient id="rr" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff8a4a"/><stop offset="1" stop-color="#cf3f28"/></linearGradient><linearGradient id="rv" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3cc4dd"/><stop offset="1" stop-color="#0b7fa8"/></linearGradient></defs>
+<circle cx="850" cy="225" r="112" fill="#fff3b0" opacity=".5"/><circle cx="850" cy="225" r="78" fill="#ffd02e"/>
+<g id="balloons"></g>
+<path d="M0 400V300L90 262 210 240 330 250 430 228 560 256 680 290 800 306 930 340 1020 400z" fill="url(#mt)"/><path d="M210 240 330 250 430 228 400 268 340 300 280 278zM560 256l120 34-60 24-50-20z" fill="#9d9ce6" opacity=".7"/>
+<path d="M1010 420V330L1040 322V286L1068 278 1076 226 1108 220 1116 262 1150 266V312L1196 320V268L1222 260 1230 196 1268 190 1276 256 1316 264V318L1370 326V292L1440 280V430z" fill="url(#rr)"/>
+<path d="M1108 220 1116 262 1150 266V312L1196 320V420H1130zM1268 190 1276 256 1316 264V318L1370 326V420H1296z" fill="#a8301f" opacity=".75"/><path d="M1040 322H1150M1196 300H1316M1010 366H1440" stroke="#ffc08a" stroke-width="5" opacity=".55"/>
+<path d="M0 372Q220 326 470 372T980 366 1440 358V540H0z" fill="#5fae4c"/>
+<g id="vines"></g><g id="train"></g>
+<path d="M0 432Q360 410 720 424T1440 414V540H0z" fill="#3f9150"/>
+<g id="shops"></g>
+<path d="M0 474Q300 446 640 470T1440 456V540H0z" fill="#e6b45a"/>
+<path d="M0 488Q300 460 640 484T1440 470V540H0z" fill="url(#rv)"/>
+<path d="M60 500q60-10 120 0M330 498q70-10 140 2M620 512q60-9 120 0M1030 500q70-10 140 0M1270 516q50-8 100 0M200 526q60-8 120 0M860 530q60-8 120 0" stroke="#d6f7ff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/>
+<g transform="translate(795 498)"><path d="M-62 0Q0 26 62 0 40 22 0 22T-62 0z" fill="#d8342b"/><circle cx="-2" cy="-24" r="8" fill="#8a4b2c"/><path d="M-10-29q8-8 17 0z" fill="#ffd02e"/><path d="M-11-14h18l4 20h-26z" fill="#ff8a1f"/><path d="M-36 14 34-22" stroke="#5b3216" stroke-width="4" stroke-linecap="round"/><path d="M28-24l16-6 2 9-14 6zM-42 11l12 1-6 10-10 0z" fill="#ffd02e"/></g>
+<g id="trees"></g>
+</svg></section>
+
+<section id="next" aria-label="At a glance"><div class="in"><div id="glance"></div><div id="wx"></div></div></section>
+
+<section class="band" id="events"><div class="in"><h2>Upcoming events</h2><p class="lead">City happenings, concerts, markets and festivals around the Verde Valley, refreshed every few hours. Check the link before you go, because plans change.</p>
+<div class="chips" id="qk" role="group" aria-label="Quick filters"></div>
+<div class="fil"><label>Town<select id="f-town"></select></label><label>Type<select id="f-type"></select></label><label>When<select id="f-when"><option value="9999">Any date</option><option value="7">Next 7 days</option><option value="31">Next 31 days</option><option value="92">Next 3 months</option></select></label><label>Search<input id="f-q" type="search" placeholder="Music, market, hike"></label></div>
+<div id="list" aria-live="polite"><p>Loading events…</p></div></div></section>
+
+<section class="band sun" id="weekly"><div class="in"><h2>Regulars around town</h2><p class="lead">Things you can count on most weeks or months. Call or check first around holidays.</p><div class="grid" id="wk"></div></div></section>
+
+<section class="band cor" id="yearly"><div class="in"><h2>Yearly favorites to watch for</h2><p class="lead">These come around every year. The last known details are shown, so you know what to look for until the next dates are confirmed.</p><div class="grid" id="annual"></div></div></section>
+
+<section class="band" id="news"><div class="in"><h2>Around town</h2><p class="lead">Headlines from the city and local papers. Each one opens at the original story.</p><div id="top1"></div><div id="nw"></div></div></section>
+
+<section class="band" id="newsletter"><div class="in nl"><div><h2>Get the weekly email</h2><p class="lead">What's coming up, the weather and local headlines, every Wednesday. It's free, and every issue has an unsubscribe link.</p>
+<form id="sub" novalidate><label for="nl-mail">Email address</label><div class="row"><input id="nl-mail" type="email" required autocomplete="email" placeholder="you@example.com"><button class="btn y" type="submit">Subscribe free</button></div><input class="hp" id="nl-hp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"><p id="nl-msg" role="status"></p></form></div>
+<div><h3 class="t">Daily briefings</h3><p>A new one lands on this page each morning.</p><div id="brs" class="chips" role="group" aria-label="Pick a briefing"></div><div id="brief" aria-live="polite"></div></div></div></section>
+
+<section class="band" id="city"><div class="in"><h2>City services</h2><p class="lead">The offices people ask about most, plus shortcuts to the official City of Cottonwood site.</p><div class="off" id="off"></div><h3 class="t">Do it online</h3><ul id="links"></ul></div></section>
+
+<section class="band sky" id="directory"><div class="in"><h2>Places to know</h2><p class="lead">Start with the must-sees, or pick a group and search. Hours change, so call before a special trip.</p><div class="chips" id="pc" role="group" aria-label="Filter places"></div><label class="q">Search places<input id="p-q" type="search" placeholder="Name or street"></label><div class="grid" id="pl" aria-live="polite"></div><p class="fine">Many listings come from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p></div></section>
+
+<section class="band" id="activities"><div class="in"><h2>Get out and do something</h2><p class="lead">Easy ways to spend a morning, a day or a date night close to home.</p><div class="act">
+<div style="--c:#3f9150"><h3>Walk the Jail Trail</h3><p>An easy path through riverside forest that links Old Town with Riverfront Park. Park at <a href="https://www.cottonwoodaz.gov/561/Area-Trails" target="_blank" rel="noopener">1101 N Main St</a>.</p></div>
+<div style="--c:#0b7fa8"><h3>Spend a day by the lagoons</h3><p>Fish, watch birds or camp at <a href="https://azstateparks.com/dead-horse" target="_blank" rel="noopener">Dead Horse Ranch State Park</a>, right beside the Verde River.</p></div>
+<div style="--c:#c2410c"><h3>Ride the canyon train</h3><p>The <a href="https://verdecanyonrr.com/" target="_blank" rel="noopener">Verde Canyon Railroad</a> leaves Clarkdale for a round trip of about 3.5 to 4 hours. Book ahead, because trains often sell out.</p></div>
+<div style="--c:#7a2f8f"><h3>Taste local wine</h3><p>Stroll the tasting rooms along Main Street in Old Town. Pick a designated driver, or stay the night and walk.</p></div>
+<div style="--c:#d8342b"><h3>Climb to a hilltop village</h3><p><a href="https://www.nps.gov/tuzi/planyourvisit/index.htm" target="_blank" rel="noopener">Tuzigoot</a> was built about 1,000 years ago by the Sinagua people. The loop trail is a third of a mile.</p></div>
+<div style="--c:#e08a00"><h3>Throw a round of disc golf</h3><p><a href="https://www.cottonwoodaz.gov/Facilities/Facility/Details/Riverfront-Park-41" target="_blank" rel="noopener">Riverfront Park</a> has an 18-tee course, a skate park, playgrounds and a dog park with a small-dog side.</p></div>
+<div style="--c:#0b6b63"><h3>Step into local history</h3><p>The volunteer-run <a href="https://clemenceaumuseum.com/" target="_blank" rel="noopener">Clemenceau Heritage Museum</a> is free. Donations keep the lights on.</p></div>
+<div style="--c:#b0197e"><h3>Hear live music</h3><p>Old Town Center for the Arts books touring acts and local talent. Upcoming shows are on the <a href="#events">calendar</a>.</p></div>
+<div style="--c:#2f5fc4"><h3>Look for eagles</h3><p>From January to March, the canyon train runs <a href="https://verdecanyonrr.com/seasons/" target="_blank" rel="noopener">eagle watch trips</a>. Sightings aren't guaranteed, but the views are.</p></div>
+</div></div></section>
+
+<section class="band sun" id="business"><div class="in"><h2>Local businesses</h2><p class="lead">Spend your money close to home. Pick a group to jump into the directory.</p>
+<div class="cats" id="cats"></div>
+<div class="spon"><div><p class="tg">Our sponsor, run by this site's owner</p><h3>Last Rodeo Insurance, LLC</h3><p>Your local GEICO agent for auto, motorcycle, RV and motorhome coverage. The office also helps with home, mobile home, renters, boat, classic car and umbrella policies through partner companies.</p><p class="b"><a class="btn y" href="tel:9282279850">Call 928-227-9850</a><a class="btn" href="https://prescottinsuranceagent.com/" target="_blank" rel="noopener">Get a quote online</a></p></div>
+<div><div class="hr"><span>Office</span><b>1046 Willow Creek Rd, Ste 119<br>Prescott, AZ 86301</b></div><div class="hr"><span>Monday to Friday</span><b>9 am to 6 pm</b></div><div class="hr"><span>Saturday</span><b>10 am to 3 pm</b></div><p class="fine">Licensed in Arizona, California, Nevada and Texas. California license #4160753. Coverage varies by state and situation, and isn't available to everyone.</p></div></div>
+<h3 class="t">Own a business here?</h3><p class="max">Listings are free. Email <a href="mailto:geicoflagstaff@gmail.com?subject=Cottonwood%20business%20listing">geicoflagstaff@gmail.com</a> with your name, address, phone, hours and website, or <a data-gh="submit-listing.yml" href="#submit">use the listing form</a> if you have a GitHub account.</p></div></section>
+
+<section class="band" id="help"><div class="in"><h2>Get help close to home</h2><p class="lead">If someone is in danger, call 911. For everything else, start here.</p><div class="num" id="nums"></div>
+<details open><summary>I need food or basics this week</summary><p>Old Town Mission at 116 E Pinal St has a food pantry and free children's clothing for people in the Verde Valley. Call <a href="tel:9286347869">928-634-7869</a> for pantry hours.</p></details>
+<details><summary>I need help with rent, utilities or a ride</summary><p>Call <a href="tel:211">211</a> or search <a href="https://search.211arizona.org/" target="_blank" rel="noopener">211 Arizona</a> for programs that serve Cottonwood. For local buses, see <a href="https://cottonwoodaz.gov/31/Visiting" target="_blank" rel="noopener">Cottonwood Area Transit</a>.</p></details>
+<details><summary>I served in the military</summary><p>Our sister site, <a href="https://86326events.github.io/naz-veterans-local/" target="_blank" rel="noopener">NAZ Veterans Local</a>, lists VA clinics, state benefits and veteran events across northern Arizona.</p></details>
+<details><summary>I want to report a pothole, streetlight or other problem</summary><p>Send it straight to the city with the <a href="https://cottonwoodaz.gov/requesttracker.aspx" target="_blank" rel="noopener">report a concern form</a>.</p></details></div></section>
+
+<section class="band sky" id="trivia"><div class="in"><h2>How Cottonwood are you?</h2><p class="lead">Six questions, one bragging right.</p><div id="qz" aria-live="polite"></div></div></section>
+
+<section class="band" id="submit"><div class="in"><h2>Add your event</h2><p class="lead">Fundraisers, classes, markets, concerts: if it's in the Verde Valley, it belongs here. It's free, and a person checks each one first.</p>
+<form id="sf"><label>Event name<input id="s-name" required></label><label>Date<input id="s-date" type="date" required></label><label>Time<input id="s-time" placeholder="10 am to 2 pm"></label><label>Place and town<input id="s-place" required></label><label>Your email, phone or a link<input id="s-link"></label><label class="w">What should people know?<textarea id="s-note" rows="3"></textarea></label><div hidden><label>Leave this empty<input id="s-hp" tabindex="-1" autocomplete="off"></label></div><div class="w"><button class="btn" id="s-go">Send my event</button></div></form><div id="so" aria-live="polite"></div>
+<p class="max">Found a mistake? Email <a href="mailto:geicoflagstaff@gmail.com?subject=Cottonwood%20Local%20correction">geicoflagstaff@gmail.com</a> or <a data-gh="correction.yml" href="#submit">send a correction on GitHub</a>.</p></div></section>
+
+<section class="band cor" id="about"><div class="in"><h2>Good to know</h2><p class="lead">How this site works, in plain words.</p>
+<details><summary>Where does the information come from?</summary><p>City of Cottonwood feeds, local papers (headline, short excerpt and link only), community calendars, the National Weather Service, OpenStreetMap and neighbors like you. It refreshes by itself every few hours.</p></details>
+<details><summary>Does the site track me?</summary><p>There are no tracking cookies and no accounts. If you sign up for the newsletter, your address goes on a private list used only to send it.</p></details>
+<details><summary>Is this the city's website?</summary><p>No. The official site is <a href="https://cottonwoodaz.gov/" target="_blank" rel="noopener">cottonwoodaz.gov</a>.</p></details>
+<details><summary>Are all the sources working?</summary><div id="src"></div></details></div></section>
+</main>
+<footer class="band"><div class="in"><h2>Cottonwood Local</h2><p>An independent community site, run by the owner of Last Rodeo Insurance, LLC, a GEICO agency in Prescott. It isn't run, endorsed or reviewed by the City of Cottonwood.</p><p id="updated"></p><p class="copy">&copy; <span id="yr">2026</span> Cottonwood Local. All rights reserved. Linked headlines, business names and logos belong to their owners.</p></div></footer>
+<script src="assets/app.js?v=2"></script>
+<script src="season-theme.js?v=2" data-site="cotton" defer></script>
 </body>
 </html>

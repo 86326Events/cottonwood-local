@@ -17,7 +17,7 @@ const SITES = {
   lrf:    { a: 'ins',   bg: ['#f6f3ec', '#0e1a17'], link: ['#quote', 'Request a quote'], snow: 1 },
   quartz: { a: 'town',  bg: ['#f9f6fa', '#150f1a'], link: ['#events', 'See local events'], own: ['rvshow'] },
   tucson: { a: 'town',  bg: ['#fff7ec', '#0f1c22'], link: ['#events', 'See local events'], greet: 'the Old Pueblo' },
-  cotton: { a: 'town',  bg: ['#f3f7f5', '#0d1816'], link: ['#events', 'See local events'], snow: 1 },
+  cotton: { a: 'town',  bg: ['#ffffff', '#0b201e'], link: ['#events', 'See local events'], bands: ['--sunbg', '--skybg', '--corbg'], snow: 1 },
   prescott: { a: 'town', bg: ['#f2f8f4', '#0b1512'], link: ['#events', 'See local events'], snow: 1, own: ['rodeo'] },
   prism:  { a: 'prism', bg: ['#f7f2fc', '#120d26'], link: ['#journey', 'Begin your reflection'], own: ['transday', 'springeq', 'pride', 'sumsol', 'falleq', 'comingout', 'winsol'], skip: ['presidents', 'labor'] }
 };
