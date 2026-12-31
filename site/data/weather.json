@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-30T14:53-07:00",
+ "updated": "2026-12-30T18:15-07:00",
  "periods": [
-  {
-   "name": "This Afternoon",
-   "temp": 58,
-   "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "S 10 mph",
-   "isDaytime": true
-  },
   {
    "name": "Tonight",
    "temp": 36,
@@ -64,6 +56,14 @@
    "short": "Chance Rain Showers then Mostly Cloudy",
    "wind": "W 2 to 6 mph",
    "isDaytime": false
+  },
+  {
+   "name": "Sunday",
+   "temp": 50,
+   "unit": "F",
+   "short": "Partly Sunny",
+   "wind": "S 0 to 5 mph",
+   "isDaytime": true
   }
  ]
 }
