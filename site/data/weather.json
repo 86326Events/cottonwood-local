@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T21:05-07:00",
+ "updated": "2026-12-31T00:28-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 36,
    "unit": "F",
    "short": "Mostly Cloudy",
-   "wind": "NE 2 mph",
+   "wind": "NE 5 mph",
    "isDaytime": false
   },
   {
    "name": "Thursday",
    "temp": 61,
    "unit": "F",
-   "short": "Patchy Fog then Partly Sunny",
-   "wind": "SE 1 to 12 mph",
+   "short": "Mostly Sunny",
+   "wind": "E 2 to 10 mph",
    "isDaytime": true
   },
   {
@@ -22,7 +22,7 @@
    "temp": 38,
    "unit": "F",
    "short": "Mostly Clear",
-   "wind": "S 3 to 7 mph",
+   "wind": "SE 3 to 8 mph",
    "isDaytime": false
   },
   {
@@ -30,15 +30,15 @@
    "temp": 63,
    "unit": "F",
    "short": "Mostly Sunny then Rain Showers Likely",
-   "wind": "SE 3 to 25 mph",
+   "wind": "SE 6 to 23 mph",
    "isDaytime": true
   },
   {
    "name": "Friday Night",
-   "temp": 38,
+   "temp": 44,
    "unit": "F",
    "short": "Showers And Thunderstorms",
-   "wind": "S 17 to 23 mph",
+   "wind": "S 17 to 28 mph",
    "isDaytime": false
   },
   {
@@ -46,23 +46,23 @@
    "temp": 48,
    "unit": "F",
    "short": "Rain Showers",
-   "wind": "S 7 to 17 mph",
+   "wind": "SW 12 to 16 mph",
    "isDaytime": true
   },
   {
    "name": "Saturday Night",
-   "temp": 33,
+   "temp": 32,
    "unit": "F",
-   "short": "Chance Rain Showers then Mostly Cloudy",
-   "wind": "W 2 to 6 mph",
+   "short": "Chance Rain Showers then Partly Cloudy",
+   "wind": "SW 6 to 10 mph",
    "isDaytime": false
   },
   {
    "name": "Sunday",
    "temp": 50,
    "unit": "F",
-   "short": "Partly Sunny",
-   "wind": "S 0 to 5 mph",
+   "short": "Mostly Sunny",
+   "wind": "SW 6 mph",
    "isDaytime": true
   }
  ]
