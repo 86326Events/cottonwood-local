@@ -1,14 +1,6 @@
 {
- "updated": "2027-01-01T02:59-07:00",
+ "updated": "2027-01-01T06:10-07:00",
  "periods": [
-  {
-   "name": "Overnight",
-   "temp": 36,
-   "unit": "F",
-   "short": "Partly Cloudy",
-   "wind": "E 5 mph",
-   "isDaytime": false
-  },
   {
    "name": "New Year's Day",
    "temp": 65,
@@ -18,7 +10,7 @@
    "isDaytime": true
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "temp": 40,
    "unit": "F",
    "short": "Showers And Thunderstorms",
@@ -64,6 +56,14 @@
    "short": "Partly Sunny",
    "wind": "E 3 mph",
    "isDaytime": true
+  },
+  {
+   "name": "Monday Night",
+   "temp": 32,
+   "unit": "F",
+   "short": "Mostly Cloudy",
+   "wind": "N 3 mph",
+   "isDaytime": false
   }
  ]
 }
