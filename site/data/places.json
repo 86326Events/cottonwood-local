@@ -942,19 +942,6 @@
   "source": "OpenStreetMap"
  },
  {
-  "id": "b65db95fc6",
-  "name": "Jerona",
-  "category": "restaurants",
-  "address": "",
-  "phone": "",
-  "website": "",
-  "hours": "",
-  "description": "",
-  "lat": 34.7390853,
-  "lon": -112.0215722,
-  "source": "OpenStreetMap"
- },
- {
   "id": "433faa5d54",
   "name": "Juanita's Taqueria",
   "category": "restaurants",
@@ -991,6 +978,19 @@
   "description": "",
   "lat": 34.7220983,
   "lon": -112.004463,
+  "source": "OpenStreetMap"
+ },
+ {
+  "id": "b65db95fc6",
+  "name": "Layla's Bakery-Cafe",
+  "category": "restaurants",
+  "address": "677 East Mingus Avenue, Cottonwood",
+  "phone": "",
+  "website": "https://www.laylasbakerycafe.com",
+  "hours": "Tu-Sa 08:00-15:00",
+  "description": "",
+  "lat": 34.7390853,
+  "lon": -112.0215722,
   "source": "OpenStreetMap"
  },
  {
