@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T08:57-07:00",
+ "updated": "2027-01-01T12:00-07:00",
  "periods": [
   {
    "name": "New Year's Day",
    "temp": 65,
    "unit": "F",
-   "short": "Sunny then Rain Showers Likely",
-   "wind": "SE 3 to 21 mph",
+   "short": "Chance Rain Showers",
+   "wind": "SE 13 to 22 mph",
    "isDaytime": true
   },
   {
    "name": "Tonight",
-   "temp": 40,
+   "temp": 41,
    "unit": "F",
    "short": "Showers And Thunderstorms",
-   "wind": "SE 14 to 25 mph",
+   "wind": "S 13 to 22 mph",
    "isDaytime": false
   },
   {
@@ -22,46 +22,46 @@
    "temp": 49,
    "unit": "F",
    "short": "Rain Showers",
-   "wind": "S 12 to 16 mph",
+   "wind": "S 9 to 14 mph",
    "isDaytime": true
   },
   {
    "name": "Saturday Night",
-   "temp": 33,
+   "temp": 30,
    "unit": "F",
-   "short": "Chance Rain Showers then Partly Cloudy",
-   "wind": "SW 3 to 9 mph",
+   "short": "Chance Rain Showers then Mostly Clear",
+   "wind": "SW 2 to 7 mph",
    "isDaytime": false
   },
   {
    "name": "Sunday",
-   "temp": 50,
+   "temp": 49,
    "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "S 6 mph",
+   "short": "Patchy Fog then Mostly Sunny",
+   "wind": "SE 1 to 5 mph",
    "isDaytime": true
   },
   {
    "name": "Sunday Night",
-   "temp": 32,
+   "temp": 29,
    "unit": "F",
-   "short": "Mostly Cloudy",
-   "wind": "SE 5 mph",
+   "short": "Mostly Cloudy then Patchy Fog",
+   "wind": "SE 1 to 5 mph",
    "isDaytime": false
   },
   {
    "name": "Monday",
    "temp": 54,
    "unit": "F",
-   "short": "Partly Sunny",
-   "wind": "E 3 mph",
+   "short": "Areas Of Fog then Partly Sunny",
+   "wind": "NE 2 mph",
    "isDaytime": true
   },
   {
    "name": "Monday Night",
    "temp": 32,
    "unit": "F",
-   "short": "Mostly Cloudy",
+   "short": "Partly Cloudy",
    "wind": "N 3 mph",
    "isDaytime": false
   }
