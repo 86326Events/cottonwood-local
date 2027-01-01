@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T12:00-07:00",
+ "updated": "2027-01-01T14:47-07:00",
  "periods": [
   {
    "name": "New Year's Day",
    "temp": 65,
    "unit": "F",
    "short": "Chance Rain Showers",
-   "wind": "SE 13 to 22 mph",
+   "wind": "S 17 to 22 mph",
    "isDaytime": true
   },
   {
