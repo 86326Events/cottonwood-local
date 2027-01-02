@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T06:35-07:00",
+ "updated": "2027-01-02T08:45-07:00",
  "periods": [
   {
    "name": "Today",
    "temp": 49,
    "unit": "F",
    "short": "Showers And Thunderstorms",
-   "wind": "S 10 to 15 mph",
+   "wind": "S 10 to 14 mph",
    "isDaytime": true
   },
   {
