@@ -1,5 +1,49 @@
 [
  {
+  "date": "2027-01-02",
+  "subject": "Cottonwood Local · Saturday, Jan 2",
+  "weather": "Today: 49°F, Showers And Thunderstorms.",
+  "alerts": [
+   {
+    "title": "Flood Watch issued January 1 at 12:18PM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=34.7392&lon=-112.0099",
+    "source": "National Weather Service",
+    "severity": "severe"
+   }
+  ],
+  "news": [
+   {
+    "title": "Cottonwood Fire Department Awarded $7,119 Grant to Enhance Child Passenger Safety",
+    "url": "https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1084",
+    "source": "City of Cottonwood",
+    "summary": ""
+   },
+   {
+    "title": "Read More Need2Know: Dec. 16-22",
+    "url": "https://www.verdenews.com/news/local/need2know-dec-16-22/article_0959b6fb-73af-4a9b-971b-cde611f594df.html",
+    "source": "Verde Independent",
+    "summary": ""
+   }
+  ],
+  "events": [
+   {
+    "title": "Manzanita Outreach Food Sharing Event",
+    "date": "2027-01-02",
+    "time": "8:00 AM – 10:00 AM",
+    "location": "CCV, 406 S 6th St",
+    "url": "https://www.verdevalleyevents.com/event/manzanita-outreach-food-sharing-event/"
+   },
+   {
+    "title": "Jerome First Saturday Art & Wine Walk",
+    "date": "2027-01-02",
+    "time": "5:00 PM – 8:00 PM",
+    "location": "Downtown Jerome",
+    "url": "https://www.verdevalleyevents.com/event/jerome-art-walk/"
+   }
+  ],
+  "markdown": "Good morning, Cottonwood. Here is what is happening for Saturday, January 2.\n\n**Weather.** Today: 49°F, Showers And Thunderstorms.\n\n**Alert:** [Flood Watch issued January 1 at 12:18PM MST until January 2 at 5:00PM MST by NWS Flagstaff AZ](https://forecast.weather.gov/MapClick.php?lat=34.7392&lon=-112.0099)\n\n## In the news\n- [Cottonwood Fire Department Awarded $7,119 Grant to Enhance Child Passenger Safety](https://cottonwoodaz.gov/CivicAlerts.aspx?aid=1084) (City of Cottonwood)\n- [Read More Need2Know: Dec. 16-22](https://www.verdenews.com/news/local/need2know-dec-16-22/article_0959b6fb-73af-4a9b-971b-cde611f594df.html) (Verde Independent)\n\n## This week\n- **Sat Jan 2** [Manzanita Outreach Food Sharing Event](https://www.verdevalleyevents.com/event/manzanita-outreach-food-sharing-event/) · 8:00 AM – 10:00 AM · CCV, 406 S 6th St\n- **Sat Jan 2** [Jerome First Saturday Art & Wine Walk](https://www.verdevalleyevents.com/event/jerome-art-walk/) · 5:00 PM – 8:00 PM · Downtown Jerome\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2027-01-01",
   "subject": "Cottonwood Local · Friday, Jan 1",
   "weather": "New Year's Day: 65°F, Sunny then Rain Showers Likely.",
