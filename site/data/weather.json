@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T20:58-07:00",
+ "updated": "2027-01-02T00:12-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 41,
    "unit": "F",
    "short": "Showers And Thunderstorms",
-   "wind": "S 13 to 22 mph",
+   "wind": "S 15 to 22 mph",
    "isDaytime": false
   },
   {
    "name": "Saturday",
    "temp": 49,
    "unit": "F",
-   "short": "Rain Showers",
-   "wind": "S 9 to 14 mph",
+   "short": "Showers And Thunderstorms",
+   "wind": "S 10 to 15 mph",
    "isDaytime": true
   },
   {
@@ -22,47 +22,47 @@
    "temp": 30,
    "unit": "F",
    "short": "Chance Rain Showers then Mostly Clear",
-   "wind": "SW 2 to 7 mph",
+   "wind": "W 2 to 8 mph",
    "isDaytime": false
   },
   {
    "name": "Sunday",
-   "temp": 49,
+   "temp": 50,
    "unit": "F",
-   "short": "Patchy Fog then Mostly Sunny",
-   "wind": "SE 1 to 5 mph",
+   "short": "Mostly Sunny",
+   "wind": "SE 2 to 6 mph",
    "isDaytime": true
   },
   {
    "name": "Sunday Night",
    "temp": 29,
    "unit": "F",
-   "short": "Mostly Cloudy then Patchy Fog",
-   "wind": "SE 1 to 5 mph",
+   "short": "Mostly Cloudy",
+   "wind": "SE 5 mph",
    "isDaytime": false
   },
   {
    "name": "Monday",
    "temp": 54,
    "unit": "F",
-   "short": "Areas Of Fog then Partly Sunny",
-   "wind": "NE 2 mph",
+   "short": "Patchy Fog then Partly Sunny",
+   "wind": "NE 3 mph",
    "isDaytime": true
   },
   {
    "name": "Monday Night",
-   "temp": 32,
+   "temp": 33,
    "unit": "F",
    "short": "Partly Cloudy",
-   "wind": "N 3 mph",
+   "wind": "NE 5 mph",
    "isDaytime": false
   },
   {
    "name": "Tuesday",
    "temp": 59,
    "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "NE 0 to 3 mph",
+   "short": "Sunny",
+   "wind": "NE 1 to 5 mph",
    "isDaytime": true
   }
  ]

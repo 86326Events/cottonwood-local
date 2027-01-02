@@ -1,29 +1,5 @@
 [
  {
-  "id": "manual-first-day-hike-2027-01-01",
-  "title": "First Day Hike",
-  "date": "2027-01-01",
-  "end_date": null,
-  "time": "10:00 AM",
-  "location": "Dead Horse Ranch State Park",
-  "url": "https://www.tinytownsusa.com/az/cottonwood/events/first-day-hike",
-  "source": "Tiny Towns USA",
-  "category": "Recreation",
-  "description": ""
- },
- {
-  "id": "86eef542f5",
-  "title": "New Year's Day Holiday Observed - Offices Closed",
-  "date": "2027-01-01",
-  "end_date": null,
-  "time": "",
-  "location": "- Cottonwood AZ 86326",
-  "url": "https://cottonwoodaz.gov/calendar.aspx?CID=14,47",
-  "source": "City of Cottonwood",
-  "category": "Closures",
-  "description": "https://cottonwoodaz.gov/calendar.aspx?EID=1985"
- },
- {
   "id": "manual-manzanita-outreach-food-sharing-2027-01-02",
   "title": "Manzanita Outreach Food Sharing Event",
   "date": "2027-01-02",
